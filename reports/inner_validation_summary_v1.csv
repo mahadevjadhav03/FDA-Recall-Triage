@@ -1,0 +1,6 @@
+,macro_f1,macro_f1,class_I_recall,class_I_recall,class_III_precision,class_III_precision,class_III_recall,class_III_recall
+,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,
+Balanced LR,0.611,0.0303,0.732,0.1607,0.3319,0.075,0.6015,0.0329
+Default LR,0.596,0.0438,0.6905,0.1498,0.5222,0.119,0.2661,0.0328
+Sample Weighted LR,0.6025,0.0467,0.7136,0.1549,0.4809,0.1423,0.3221,0.0543

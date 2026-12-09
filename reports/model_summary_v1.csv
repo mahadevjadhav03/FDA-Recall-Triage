@@ -1,0 +1,9 @@
+model,evaluation,macro_f1_mean,macro_f1_std,class_I_precision_mean,class_I_precision_std,class_I_recall_mean,class_I_recall_std,class_II_precision_mean,class_II_precision_std,class_II_recall_mean,class_II_recall_std,class_III_precision_mean,class_III_precision_std,class_III_recall_mean,class_III_recall_std
+Keyword Rules,strict_test,0.5173,0.0907,0.8144,0.2431,0.559,0.1968,0.7212,0.0369,0.9227,0.0599,0.2703,0.2007,0.05,0.0248
+Keyword Rules,test,0.5413,0.0776,0.8157,0.2262,0.6174,0.1341,0.737,0.0417,0.8959,0.0974,0.2812,0.1159,0.0749,0.0216
+Majority Classifier,strict_test,0.248,0.012,0.0,0.0,0.0,0.0,0.5934,0.0456,1.0,0.0,0.0,0.0,0.0,0.0
+Majority Classifier,test,0.2481,0.0102,0.0,0.0,0.0,0.0,0.5935,0.0385,1.0,0.0,0.0,0.0,0.0,0.0
+Product Type Prior,strict_test,0.248,0.012,0.0,0.0,0.0,0.0,0.5934,0.0456,1.0,0.0,0.0,0.0,0.0,0.0
+Product Type Prior,test,0.2481,0.0102,0.0,0.0,0.0,0.0,0.5935,0.0385,1.0,0.0,0.0,0.0,0.0,0.0
+TF-IDF + Logistic Regression,strict_test,0.6068,0.0754,0.7483,0.1516,0.6954,0.148,0.7699,0.0412,0.8548,0.0561,0.4653,0.1623,0.231,0.073
+TF-IDF + Logistic Regression,test,0.6225,0.0784,0.7502,0.1496,0.7574,0.1174,0.7965,0.0389,0.8279,0.0964,0.4406,0.1102,0.2462,0.0626

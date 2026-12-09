@@ -1,0 +1,5 @@
+,class_I_precision,class_I_precision,class_I_recall,class_I_recall,flagged_share,flagged_share,macro_f1_rule,macro_f1_rule,macro_f1_plain,macro_f1_plain,plain_class_I_recall,plain_class_I_recall,log_loss_uncal,log_loss_uncal,log_loss_cal,log_loss_cal,brier_uncal,brier_uncal,brier_cal,brier_cal
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+evaluation,,,,,,,,,,,,,,,,,,,,
+strict_test,0.5477,0.0958,0.956,0.0444,0.5705,0.0642,0.5318,0.0265,0.6282,0.0731,0.775,0.1027,0.7202,0.1539,0.6698,0.0854,0.4184,0.0984,0.3983,0.068
+test,0.5873,0.0895,0.9669,0.0306,0.5613,0.0667,0.5546,0.0314,0.6439,0.0715,0.8239,0.0838,0.6987,0.2104,0.6282,0.1053,0.4023,0.1253,0.3763,0.0842

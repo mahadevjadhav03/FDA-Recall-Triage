@@ -1,0 +1,1182 @@
+fold,recall_number,event_id,product_type,classification,p_class_i,error,reason_norm
+1,D-0184-2021,87005,Drugs,Class II,0.40727419656097186,FP,presence of particulate matter - found in reserve sample vials at the firm.
+1,D-0261-2021,87269,Drugs,Class I,0.15917114308394487,FN,labeling; label mixup; syringe barrels may containing markings for 150 mg/ml (corresponding to 120 mg/0.8ml strength) instead of 100 mg/ml markings (corresponding to 100 mg/ml strength)
+1,D-0250-2021,87233,Drugs,Class III,0.22659058824334122,FP,labeling; label mix-up; correctly labeled 2 ml vials were packaged into blister strips labeled for 1 ml vials
+1,D-0262-2021,87269,Drugs,Class I,0.15833652620134925,FN,labeling; label mixup; syringe barrels may contain markings for 100 mg/ml (corresponding to 100 mg/ml strength) instead of 150 mg/ml (corresponding to 120 mg/0.8ml strength)
+1,D-0313-2021,87484,Drugs,Class II,0.3988036675791415,FP,presence of particulate matter.one confirmed customer report of particulate matter within two semi-rigid bottles identified prior to use
+1,D-0615-2021,87537,Drugs,Class I,0.13198497493295047,FN,temperature abuse: product samples were stored at temperatures below 32* f which is not in accordance with storage requirements that could cause a lack of efficacy and damage to the cartridge and pen-injectors.
+1,D-0620-2021,87537,Drugs,Class I,0.13198497493295047,FN,temperature abuse: product samples were stored at temperatures below 32* f which is not in accordance with storage requirements that could cause a lack of efficacy and damage to the cartridge and pen-injectors.
+1,D-0612-2021,87537,Drugs,Class I,0.13198497493295047,FN,temperature abuse: product samples were stored at temperatures below 32* f which is not in accordance with storage requirements that could cause a lack of efficacy and damage to the cartridge and pen-injectors.
+1,D-0623-2021,87537,Drugs,Class I,0.13198497493295047,FN,temperature abuse: product samples were stored at temperatures below 32* f which is not in accordance with storage requirements that could cause a lack of efficacy and damage to the cartridge and pen-injectors.
+1,D-0614-2021,87537,Drugs,Class I,0.13198497493295047,FN,temperature abuse: product samples were stored at temperatures below 32* f which is not in accordance with storage requirements that could cause a lack of efficacy and damage to the cartridge and pen-injectors.
+1,D-0613-2021,87537,Drugs,Class I,0.13198497493295047,FN,temperature abuse: product samples were stored at temperatures below 32* f which is not in accordance with storage requirements that could cause a lack of efficacy and damage to the cartridge and pen-injectors.
+1,D-0611-2021,87537,Drugs,Class I,0.13198497493295047,FN,temperature abuse: product samples were stored at temperatures below 32* f which is not in accordance with storage requirements that could cause a lack of efficacy and damage to the cartridge and pen-injectors.
+1,D-0619-2021,87537,Drugs,Class I,0.13198497493295047,FN,temperature abuse: product samples were stored at temperatures below 32* f which is not in accordance with storage requirements that could cause a lack of efficacy and damage to the cartridge and pen-injectors.
+1,D-0616-2021,87537,Drugs,Class I,0.13198497493295047,FN,temperature abuse: product samples were stored at temperatures below 32* f which is not in accordance with storage requirements that could cause a lack of efficacy and damage to the cartridge and pen-injectors.
+1,D-0621-2021,87537,Drugs,Class I,0.13198497493295047,FN,temperature abuse: product samples were stored at temperatures below 32* f which is not in accordance with storage requirements that could cause a lack of efficacy and damage to the cartridge and pen-injectors.
+1,D-0368-2021,87751,Drugs,Class II,0.6055097212840577,FP,marketed without approved nda/anda: fda analysis results obtained the presence of tadalafil and/or sildenafil.
+1,D-0382-2021,87711,Drugs,Class II,0.559146250932699,FP,marketed without approved nda/anda: fda analysis results obtained the presence of tadalafil.
+1,D-0383-2021,87711,Drugs,Class II,0.559146250932699,FP,marketed without approved nda/anda: fda analysis results obtained the presence of tadalafil.
+1,D-0388-2021,87630,Drugs,Class II,0.6944046764376788,FP,marketed without approved nda/anda: fda analysis results obtained the presence of sildenafil and tadalafil.
+1,D-0352-2021,87613,Drugs,Class II,0.6226191425004539,FP,marketed without approved nda/anda: fda analysis results obtained the presence of tadalafil and sildenafil.
+1,D-0354-2021,87653,Drugs,Class II,0.6055097212840577,FP,marketed without approved nda/anda: fda analysis results obtained the presence of tadalafil and/or sildenafil.
+1,D-0381-2021,87711,Drugs,Class II,0.559146250932699,FP,marketed without approved nda/anda: fda analysis results obtained the presence of tadalafil.
+1,D-0369-2021,87751,Drugs,Class II,0.6055097212840577,FP,marketed without approved nda/anda: fda analysis results obtained the presence of tadalafil and/or sildenafil.
+1,D-0391-2021,87922,Drugs,Class III,0.21430476822738356,FP,subpotent and presence of particulates .
+1,D-0371-2021,87751,Drugs,Class II,0.6055097212840577,FP,marketed without approved nda/anda: fda analysis results obtained the presence of tadalafil and/or sildenafil.
+1,D-0370-2021,87751,Drugs,Class II,0.6055097212840577,FP,marketed without approved nda/anda: fda analysis results obtained the presence of tadalafil and/or sildenafil.
+1,D-0353-2021,87653,Drugs,Class II,0.6055097212840577,FP,marketed without approved nda/anda: fda analysis results obtained the presence of tadalafil and/or sildenafil.
+1,D-0630-2021,88008,Drugs,Class III,0.173299050093771,FP,labeling; wrong barcode; error in the machine-readable barcode which could result in some units being read as naproxen tablets 500 mg. product is labeled correctly as levetiracetam
+1,D-0653-2021,88182,Drugs,Class III,0.2501934647400868,FP,superpotent
+1,D-0691-2021,88190,Drugs,Class I,0.032572068282947494,FN,labeling not elsewhere classified: hand sanitizer packaged in containers resembling drinking water bottles.
+1,D-0694-2021,88156,Drugs,Class I,0.13940948460088393,FN,hand sanitizer packaged in bottles that resemble beverage containers.
+1,D-0727-2021,88310,Drugs,Class II,0.4906560516859722,FP,marketed without an approved nda/anda
+1,D-0773-2021,88505,Drugs,Class II,0.24019850521080324,FP,labeling: label error on declared strength - autoinjector devices labeled as 0.75 mg / 0.5 ml actually contain 1.5 mg / 0.5 ml of product.
+1,D-0009-2022,88764,Drugs,Class I,0.07543438358881686,FN,"subpotent drug: vial contained a liquid substance, instead of the expected powder substance. there was also a lack of full drug effect upon administration."
+1,D-0228-2022,88866,Drugs,Class II,0.1907714431986531,FP,failed excipient specification; product manufactured using an excipient found to be oos for conductivity
+1,D-0285-2022,89141,Drugs,Class III,0.20605782744960716,FP,superpotent; hydrochlorothiazide
+1,D-0276-2022,89060,Drugs,Class II,0.4576900419880537,FP,product mix-up
+1,D-0282-2022,88910,Drugs,Class II,0.33806018511719377,FP,superpotent drug
+1,D-0288-2022,89136,Drugs,Class II,0.3431250735555784,FP,labeling: label mix-up: vials labeled as moxifloxacin 1 mg/ml may actually contain moxifloxacin 5 mg/ml
+1,F-0204-2021,87065,Food,Class II,0.18265560546263612,FP,ground tuna may contain elevated levels of histamine.
+1,F-0206-2021,86987,Food,Class II,0.6015082301390402,FP,product is potentially contaminated with salmonella.
+1,F-0198-2021,87043,Food,Class II,0.5069722127604094,FP,the product has been recalled due to undeclared (allergen) egg.
+1,F-0261-2021,87180,Food,Class II,0.6414987239233653,FP,product is potentially contaminated with listeria monocytogenes.
+1,F-0286-2021,87240,Food,Class II,0.32341450359215845,FP,undeclared ingredients including but not limited to pecans and almonds
+1,F-0289-2021,87272,Food,Class II,0.42666438230795434,FP,undeclared soy
+1,F-0241-2021,87191,Food,Class II,0.4787668426666216,FP,"coffee cake may contain undeclared wheat, egg, milk, and walnuts."
+1,F-0237-2021,87162,Food,Class II,0.5450391459948097,FP,"undeclared allergens of egg, milk, and wheat"
+1,F-0240-2021,87191,Food,Class II,0.46969683915845667,FP,"coffee cake may contain undeclared wheat, egg, and milk."
+1,F-0258-2021,87180,Food,Class II,0.6414987239233653,FP,product is potentially contaminated with listeria monocytogenes.
+1,F-0276-2021,87183,Food,Class II,0.2558027358711357,FP,milk contaminated with food grade sanitizer
+1,F-0238-2021,87162,Food,Class II,0.2786244982236362,FP,"undeclared wheat, egg, and coconut oil"
+1,F-0243-2021,87185,Food,Class II,0.5167518131085309,FP,canadian food inspection agency tested product with results of 1.4 ppm of egg.
+1,F-0264-2021,87180,Food,Class II,0.6414987239233653,FP,product is potentially contaminated with listeria monocytogenes.
+1,F-0288-2021,87209,Food,Class II,0.3875782076210477,FP,undeclared milk due to mislabeling
+1,F-0265-2021,87180,Food,Class II,0.6414987239233653,FP,product is potentially contaminated with listeria monocytogenes.
+1,F-0239-2021,87162,Food,Class II,0.5450391459948097,FP,"undeclared allergens of egg, milk, and wheat"
+1,F-0259-2021,87180,Food,Class II,0.6414987239233653,FP,product is potentially contaminated with listeria monocytogenes.
+1,F-0260-2021,87180,Food,Class II,0.6414987239233653,FP,product is potentially contaminated with listeria monocytogenes.
+1,F-0263-2021,87180,Food,Class II,0.6414987239233653,FP,product is potentially contaminated with listeria monocytogenes.
+1,F-0262-2021,87180,Food,Class II,0.6414987239233653,FP,product is potentially contaminated with listeria monocytogenes.
+1,F-0233-2021,87071,Food,Class II,0.6438350752265976,FP,undeclared milk and egg in cake flour
+1,F-0340-2021,87368,Food,Class II,0.2767645059474781,FP,undeclared pecans in chocolate covered pretzels
+1,F-0319-2021,87194,Food,Class III,0.18637888136391978,FP,the firm received a consumer complaints that the product was spoiled.
+1,F-0332-2021,87291,Food,Class III,0.19428456810476077,FP,rancidity and packaging integrity defects in gf sprouted rolled oats
+1,F-0426-2021,87543,Food,Class II,0.44533757250661493,FP,undeclared milk
+1,F-0338-2021,87336,Food,Class III,0.2013995473467944,FP,incorrect labeling on bottom of packaging (undeclared peanuts).
+1,F-0337-2021,87468,Food,Class II,0.3060789921619215,FP,product may contain undeclared almonds.
+1,F-0370-2021,87416,Food,Class II,0.6718055403192154,FP,products may be contaminated with listeria monocytogenes.
+1,F-0372-2021,87416,Food,Class II,0.6718055403192154,FP,products may be contaminated with listeria monocytogenes.
+1,F-0354-2021,87478,Food,Class II,0.7435002682071263,FP,potential to contain undeclared egg
+1,F-0375-2021,87416,Food,Class II,0.6718055403192154,FP,products may be contaminated with listeria monocytogenes.
+1,F-0373-2021,87416,Food,Class II,0.6718055403192154,FP,products may be contaminated with listeria monocytogenes.
+1,F-0374-2021,87416,Food,Class II,0.6718055403192154,FP,products may be contaminated with listeria monocytogenes.
+1,F-0366-2021,87416,Food,Class II,0.6718055403192154,FP,products may be contaminated with listeria monocytogenes.
+1,F-0371-2021,87416,Food,Class II,0.6718055403192154,FP,products may be contaminated with listeria monocytogenes.
+1,F-0369-2021,87416,Food,Class II,0.6718055403192154,FP,products may be contaminated with listeria monocytogenes.
+1,F-0368-2021,87416,Food,Class II,0.6718055403192154,FP,products may be contaminated with listeria monocytogenes.
+1,F-0367-2021,87416,Food,Class II,0.6718055403192154,FP,products may be contaminated with listeria monocytogenes.
+1,F-0424-2021,87628,Food,Class II,0.3246043890607777,FP,"the product was found to contain undeclared yellow# 6, verified via private lab analysis."
+1,F-0458-2021,87713,Food,Class II,0.2923593442733139,FP,dark chocolate walnuts were packed in a container labeled at dark chocolate espresso beans and does not declare walnuts as an allergen bottom label with nutritional information is correct for the dark chocolate walnuts.
+1,F-0544-2021,87885,Food,Class II,0.3471950719112523,FP,masala contains undeclared milk in the ghee ingredient
+1,F-0538-2021,87835,Food,Class II,0.42666438230795434,FP,undeclared soy
+1,F-0494-2021,87823,Food,Class II,0.18598467270681007,FP,product may contain undeclared soy.
+1,F-0457-2021,87681,Food,Class II,0.2691049860411142,FP,possible egg and wheat allergen cross-contact contamination during packaging.
+1,F-0537-2021,87835,Food,Class II,0.42666438230795434,FP,undeclared soy
+1,F-0459-2021,87707,Food,Class II,0.3099310112100114,FP,ice cream contains undeclared soy lecithin and coconut oil
+1,F-0469-2021,87634,Food,Class II,0.27132399315265143,FP,an incorrect label was applied to the back of ranch dressing bottles. the incorrect label contained the ingredient information for zesty italian dressing which fails to disclose the presence of milk and egg present in the product.
+1,F-0488-2021,87800,Food,Class III,0.18381407491499857,FP,firm determined that pesticide bifenazate mrl is out of compliance for the us market. us mrl = 5ppm. product tested = 5.8ppm.
+1,F-0492-2021,87911,Food,Class II,0.2342036354465171,FP,inspection by california department of public health found that labeling did not properly declare milk.
+1,F-0496-2021,87816,Food,Class II,0.5425811223467062,FP,"product contains undeclared dijon mustard and red wine vinegar, which resulted in naturally occurring sulfites being undeclared on the label."
+1,F-0493-2021,87911,Food,Class II,0.2342036354465171,FP,inspection by california department of public health found that labeling did not properly declare milk.
+1,F-0680-2021,88059,Food,Class II,0.35604004401489936,FP,"three flavors of 3x protein granola are labeled to contain whey, but do not declare milk on the label."
+1,F-0656-2021,88003,Food,Class II,0.4523280616959982,FP,"undeclared allergens (wheat, soy, milk)"
+1,F-0706-2021,88118,Food,Class II,0.25462076193508415,FP,oda determined htst recording chart out of compliance. the butter made from the pasteurized milk on 4/7/21 is being recalled.
+1,F-0649-2021,87806,Food,Class II,0.20825242662853866,FP,the firm was notified via a customer complaint that they found foreign objects in the packaging of the product.
+1,F-0652-2021,87806,Food,Class II,0.20825242662853866,FP,the firm was notified via a customer complaint that they found foreign objects in the packaging of the product.
+1,F-0650-2021,87806,Food,Class II,0.20825242662853866,FP,the firm was notified via a customer complaint that they found foreign objects in the packaging of the product.
+1,F-0653-2021,87988,Food,Class II,0.1700383378521679,FP,label declares heavy cream and butter but it does not list milk.
+1,F-0651-2021,87806,Food,Class II,0.20825242662853866,FP,the firm was notified via a customer complaint that they found foreign objects in the packaging of the product.
+1,F-0672-2021,88050,Food,Class I,0.11471584023997194,FN,farro-containing products fail to declare the major food allergen wheat
+1,F-0679-2021,88059,Food,Class II,0.35604004401489936,FP,"three flavors of 3x protein granola are labeled to contain whey, but do not declare milk on the label."
+1,F-0681-2021,88059,Food,Class II,0.35604004401489936,FP,"three flavors of 3x protein granola are labeled to contain whey, but do not declare milk on the label."
+1,F-0671-2021,88050,Food,Class I,0.11471584023997194,FN,farro-containing products fail to declare the major food allergen wheat
+1,F-0648-2021,87806,Food,Class II,0.20825242662853866,FP,the firm was notified via a customer complaint that they found foreign objects in the packaging of the product.
+1,F-0762-2021,88171,Food,Class I,0.16564269230417009,FN,undeclared allergen: fish (anchovies) on product labeling.
+1,F-0789-2021,88263,Food,Class III,0.19667051027882124,FP,vitamin d dietary supplement may contain coq10
+1,F-0769-2021,88172,Food,Class II,0.3838964620419718,FP,undeclared fish allergen
+1,F-0827-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0839-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0836-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0844-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0824-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0830-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0870-2021,88458,Food,Class III,0.2384004200184941,FP,incorrect ingredient labeling
+1,F-0843-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0828-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0819-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0838-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0832-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0817-2021,88151,Food,Class II,0.27784688507058725,FP,potential to be contaminated with bacteria
+1,F-0821-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0840-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0796-2021,88183,Food,Class II,0.2352195670501858,FP,canadian food inspection agency tested blueberries and found cyclospora cayetanensis.
+1,F-0842-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0820-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0826-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0835-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0837-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0823-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0833-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0807-2021,88276,Food,Class II,0.23820743250241083,FP,internal label review found that their labeling did not properly declare milk (sub ingredient of margarine) or as an allergen
+1,F-0825-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0906-2021,88192,Food,Class II,0.3776492234510244,FP,potential contamination with salmonella in frozen cooked shrimp
+1,F-0822-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0831-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0829-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0841-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0795-2021,88302,Food,Class I,0.16019934505337124,FN,sulfites not disclosed on labeling
+1,F-0834-2021,88305,Food,Class II,0.8554311626904457,FP,may be contaminated with listeria monocytogenes
+1,F-0978-2021,88438,Food,Class II,0.40563402474802057,FP,undeclared milk. products may be contaminated with milk residue.
+1,F-0933-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0947-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0986-2021,88643,Food,Class II,0.34583385343257134,FP,undeclared sulfites
+1,F-0950-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0938-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0980-2021,88438,Food,Class II,0.40563402474802057,FP,undeclared milk. products may be contaminated with milk residue.
+1,F-0944-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0948-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0952-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0976-2021,88438,Food,Class II,0.40563402474802057,FP,undeclared milk. products may be contaminated with milk residue.
+1,F-0958-2021,88503,Food,Class II,0.3587737008614711,FP,the firm's contract manufacturer found positive environmental samples analyzed for listeria and salmonella species.
+1,F-1016-2021,88582,Food,Class II,0.44533757250661493,FP,undeclared milk
+1,F-0954-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0943-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0936-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0935-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0934-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0930-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0945-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0941-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0939-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0957-2021,88503,Food,Class II,0.3587737008614711,FP,the firm's contract manufacturer found positive environmental samples analyzed for listeria and salmonella species.
+1,F-0940-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0949-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0979-2021,88438,Food,Class II,0.40563402474802057,FP,undeclared milk. products may be contaminated with milk residue.
+1,F-0951-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0956-2021,88459,Food,Class II,0.7521799466474571,FP,undeclared egg allergen
+1,F-0932-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0942-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-1015-2021,88654,Food,Class II,0.19875067065415125,FP,butter and buttermilk declared in the ingredients statement but the contains statement does not declare milk.
+1,F-0931-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0991-2021,88605,Food,Class II,0.44917016484905076,FP,"undeclared milk, coconut, and walnut. product contains milk in cream cheese frosting, coconut in the cake batter, and walnuts as garnish around cake."
+1,F-0977-2021,88438,Food,Class II,0.40563402474802057,FP,undeclared milk. products may be contaminated with milk residue.
+1,F-0937-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0946-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0953-2021,88495,Food,Class II,0.4178429200613218,FP,recall initiated after notification from supplier of recall of frozen shrimp due to salmonella contamination that had been used in sushi products.
+1,F-0066-2022,88851,Food,Class II,0.6207283913886121,FP,undeclared egg yolks
+1,F-0019-2022,88752,Food,Class II,0.3103699211578425,FP,undeclared walnuts on product label.
+1,F-0062-2022,88766,Food,Class II,0.17714879937701902,FP,a customer notified the firm that the product contained glass pieces.
+1,F-0060-2022,88766,Food,Class II,0.17714879937701902,FP,a customer notified the firm that the product contained glass pieces.
+1,F-0063-2022,88766,Food,Class II,0.17714879937701902,FP,a customer notified the firm that the product contained glass pieces.
+1,F-0056-2022,88766,Food,Class II,0.17714879937701902,FP,a customer notified the firm that the product contained glass pieces.
+1,F-0057-2022,88766,Food,Class II,0.17714879937701902,FP,a customer notified the firm that the product contained glass pieces.
+1,F-0055-2022,88766,Food,Class II,0.17714879937701902,FP,a customer notified the firm that the product contained glass pieces.
+1,F-1025-2021,88646,Food,Class II,0.6731324188143487,FP,potential to contain listeria monocytogenes
+1,F-0064-2022,88766,Food,Class II,0.17714879937701902,FP,a customer notified the firm that the product contained glass pieces.
+1,F-1018-2021,88659,Food,Class II,0.42666438230795434,FP,undeclared soy
+1,F-1019-2021,88659,Food,Class II,0.42666438230795434,FP,undeclared soy
+1,F-1023-2021,88686,Food,Class III,0.24839895757669966,FP,undeclared sulfites in product label.
+1,F-0010-2022,88739,Food,Class II,0.22211751212461672,FP,it was discovered that bottles of brain and memory power boost was filled with multi vitamin-mineral product - neurovite plus
+1,F-0059-2022,88766,Food,Class II,0.17714879937701902,FP,a customer notified the firm that the product contained glass pieces.
+1,F-0061-2022,88766,Food,Class II,0.17714879937701902,FP,a customer notified the firm that the product contained glass pieces.
+1,F-0054-2022,88766,Food,Class II,0.17714879937701902,FP,a customer notified the firm that the product contained glass pieces.
+1,F-0058-2022,88766,Food,Class II,0.17714879937701902,FP,a customer notified the firm that the product contained glass pieces.
+1,F-1024-2021,88686,Food,Class III,0.24839895757669966,FP,undeclared sulfites in product label.
+1,F-1026-2021,88633,Food,Class II,0.28420336747064173,FP,fish not declared as an allergen
+1,F-0120-2022,88947,Food,Class II,0.45077427087618943,FP,undeclared allergen - milk
+1,F-0084-2022,88556,Food,Class II,0.39284610101079886,FP,positive environmental samples analyzed for listeria and salmonella species.
+1,F-0081-2022,88556,Food,Class II,0.39284610101079886,FP,positive environmental samples analyzed for listeria and salmonella species.
+1,F-0119-2022,88947,Food,Class II,0.45077427087618943,FP,undeclared allergen - milk
+1,F-0117-2022,88915,Food,Class II,0.7409574035651234,FP,frozen dough contains onions recalled for salmonella
+1,F-0211-2022,88942,Food,Class III,0.17555010565464169,FP,fsis notified fda of a customer finding plastic pieces in chopped romaine lettuce
+1,F-0221-2022,89069,Food,Class I,0.12458307695077758,FN,internal product label review discovered that wheat is not declared as an ingredient or allergen in cranberry walnut salad. flatbread chips which contain wheat are visible through clear plastic container.
+1,F-0079-2022,88556,Food,Class II,0.39284610101079886,FP,positive environmental samples analyzed for listeria and salmonella species.
+1,F-0118-2022,88947,Food,Class II,0.45077427087618943,FP,undeclared allergen - milk
+1,F-0080-2022,88556,Food,Class II,0.39284610101079886,FP,positive environmental samples analyzed for listeria and salmonella species.
+1,F-0095-2022,88804,Food,Class II,0.252305482624195,FP,pharmanex jungamals was found to have a missing fish allergen statement on the label due to fish gelatin as a sub-component of the vitamin e ingredient.
+1,F-0083-2022,88556,Food,Class II,0.39284610101079886,FP,positive environmental samples analyzed for listeria and salmonella species.
+1,F-0082-2022,88556,Food,Class II,0.39284610101079886,FP,positive environmental samples analyzed for listeria and salmonella species.
+1,F-0078-2022,88556,Food,Class II,0.39284610101079886,FP,positive environmental samples analyzed for listeria and salmonella species.
+1,F-0358-2022,89115,Food,Class II,0.19361273650921196,FP,probiotic products contaminated with pseudomonas aeruginosa .
+1,F-0285-2022,89127,Food,Class II,0.7079364043077064,FP,potential salmonella contamination.
+1,F-0272-2022,89066,Food,Class I,0.13779112505575278,FN,"product bottle has potential to become pressurized over time. when consumer opens a bottle, the cap, capsules, and product powder could be forcefully expelled, and customers may sustain injuries to their hands and eyes."
+1,F-0279-2022,88993,Food,Class III,0.21907122082315164,FP,undeclared soy allergen in frozen pizza
+1,F-0359-2022,89115,Food,Class II,0.19361273650921196,FP,probiotic products contaminated with pseudomonas aeruginosa .
+1,F-0275-2022,88974,Food,Class II,0.4397906956603756,FP,product contains elevated levels of lead and cadmium
+1,F-0273-2022,89116,Food,Class II,0.20089728575311935,FP,potential to contain glass
+1,F-0280-2022,89118,Food,Class II,0.8684131411702658,FP,listeria monocytogenes.
+1,F-0357-2022,89115,Food,Class II,0.19361273650921196,FP,probiotic products contaminated with pseudomonas aeruginosa .
+2,D-0372-2022,89310,Drugs,Class II,0.32747820583408865,FP,defective delivery system
+2,D-0388-2022,89388,Drugs,Class III,0.3799239523441145,FP,subpotent drug
+2,D-0650-2022,89749,Drugs,Class II,0.23365498406042282,FP,cgmp deviations: the recall is due to the potential cross-contamination at the contract manufacturer (ultra tab laboratories inc.)
+2,D-0740-2022,89705,Drugs,Class II,0.25406210313168887,FP,cgmp deviations: lots and products of hand sanitizer are being recalled because they were manufactured under the same conditions as the product lot found to contain methanol.
+2,D-0718-2022,89717,Drugs,Class II,0.3383144525621714,FP,sub potent
+2,D-0644-2022,89706,Drugs,Class II,0.36304058611959916,FP,"labeling: label mix-up-the primary label on the front of the bottles have 50% isopropyl alcohol affixed to the containers. however, the product inside the bottle is hydrogen peroxide, topical solution usp with active ingredient hydrogen peroxide (stabilized) 3%, 32 fl ounces. the back label is correct. product is packaged in dark bottles."
+2,D-0723-2022,89717,Drugs,Class III,0.3383144525621714,FP,sub potent
+2,D-0724-2022,89717,Drugs,Class II,0.5318320116954165,FP,super potent and failed reconstitution time
+2,D-0721-2022,89717,Drugs,Class III,0.6006265657209734,FP,super potent
+2,D-0720-2022,89717,Drugs,Class III,0.3383144525621714,FP,sub potent
+2,D-0722-2022,89717,Drugs,Class III,0.3383144525621714,FP,sub potent
+2,D-0719-2022,89717,Drugs,Class II,0.34526874818153064,FP,product found to be sub potent or exceeded reconstitution time
+2,D-0651-2022,89749,Drugs,Class II,0.23365498406042282,FP,cgmp deviations: the recall is due to the potential cross-contamination at the contract manufacturer (ultra tab laboratories inc.)
+2,D-0745-2022,89937,Drugs,Class III,0.4521221534481457,FP,"labeling: incorrect barcode: product barcode incorrectly identifies the product as rocuronium bromide injection 100 mg per 10 ml instead of sodium chloride injection 23.4%, 120 meq per 30 ml."
+2,D-0859-2022,90167,Drugs,Class II,0.2878663359452286,FP,cgmp deviations: fda analysis found product to contain acetaldehyde above specification limits.
+2,D-0879-2022,90124,Drugs,Class III,0.20101118954793623,FP,subpotent drug: low oos for menthol content at the three month room temperature.
+2,D-0787-2022,89905,Drugs,Class III,0.5567027095006464,FP,incorrect/undeclared excipient: product contains alcohol
+2,D-0846-2022,89993,Drugs,Class III,0.2727151484343513,FP,failed viscosity specification - product was below specificcation
+2,D-0858-2022,90088,Drugs,Class III,0.27812968677483213,FP,"presence of foreign substance: customer complaint for the presence of dark, gritty substance found within the bottle which was determined to be activated carbon from the desiccant canister inside the bottle."
+2,D-0857-2022,90088,Drugs,Class III,0.27812968677483213,FP,"presence of foreign substance: customer complaint for the presence of dark, gritty substance found within the bottle which was determined to be activated carbon from the desiccant canister inside the bottle."
+2,D-0786-2022,90067,Drugs,Class II,0.3208113806794789,FP,cgmp deviations: fda analysis found product to contain acetaldehyde and acetal above specification limits.
+2,D-0828-2022,89938,Drugs,Class II,0.2603777656369862,FP,failed reconstitution time
+2,D-1158-2022,90359,Drugs,Class II,0.34004300117127834,FP,marketed without an unapproved nda/anda: all lots were found to be unapproved drugs based on labeling claims.
+2,D-1159-2022,90359,Drugs,Class II,0.34004300117127834,FP,marketed without an unapproved nda/anda: all lots were found to be unapproved drugs based on labeling claims.
+2,D-0889-2022,90162,Drugs,Class II,0.28392908829630803,FP,defective delivery system: customer complaints exceeded respective action limits.
+2,D-1148-2022,90152,Drugs,Class II,0.5435288631156311,FP,subpotent drug: fda analysis has revealed some bottles of these products were sub potent for ethanol.
+2,D-1169-2022,90506,Drugs,Class II,0.3362784363494273,FP,defective delivery system: customer complaints received for ripping patches and tight release/adhesive transfer.
+2,D-1341-2022,90551,Drugs,Class II,0.5729718875517328,FP,marketed without an approved nda/anda: unapproved drug based on label claims.
+2,D-1170-2022,90442,Drugs,Class II,0.2538657350204287,FP,defective delivery system: potential defect that could prevent the product from dispensing as intended.
+2,D-1339-2022,90551,Drugs,Class II,0.5729718875517328,FP,marketed without an approved nda/anda: unapproved drug based on label claims.
+2,D-1191-2022,90509,Drugs,Class II,0.49459389209918325,FP,"labeling: label mix-up-the primary label on the front of the bottles have hydrogen peroxide affixed to the front and back of the containers. however, the product inside the bottle is 70% isopropyl alcohol."
+2,D-1340-2022,90551,Drugs,Class II,0.5729718875517328,FP,marketed without an approved nda/anda: unapproved drug based on label claims.
+2,D-1304-2022,90550,Drugs,Class III,0.18017508483836212,FP,defective container: tube split from side seam
+2,D-1305-2022,90541,Drugs,Class II,0.18322290068865096,FP,defective container: recall of these batches has been initiated due to complaints of difficult to open blister and tablet breaks while opening the blister .
+2,D-1348-2022,90699,Drugs,Class II,0.1994177219094731,FP,"temperature abuse: product distributed in refrigerated trucks with labels attached to pallets indicating ""refrigerate upon arrival"", however product is labeled to be stored in a controlled room temperature environment."
+2,D-1349-2022,90677,Drugs,Class III,0.3799239523441145,FP,subpotent drug
+2,D-1306-2022,90541,Drugs,Class II,0.18322290068865096,FP,defective container: recall of these batches has been initiated due to complaints of difficult to open blister and tablet breaks while opening the blister .
+2,D-1474-2022,90619,Drugs,Class II,0.5765162472833321,FP,labeling: product contains undeclared api - product contains undeclared ethyl alcohol
+2,D-1475-2022,90619,Drugs,Class II,0.5765162472833321,FP,labeling: product contains undeclared api - product contains undeclared ethyl alcohol
+2,D-1544-2022,90898,Drugs,Class III,0.493583231883814,FP,incorrect product formulation: oxytocin 30 units was added to an iv bag of 0.45% sodium chloride (500ml) instead of 0.9% sodium chloride (500ml).
+2,D-0001-2023,90874,Drugs,Class II,0.40356055354475,FP,gmp deviations: fda analysis found product to contain acetaldehyde and acetal above specification limits.
+2,D-0008-2023,90828,Drugs,Class II,0.5949821181014024,FP,marketed without an approved nda/anda; unapproved new drug
+2,D-0013-2023,90896,Drugs,Class II,0.6699104439559468,FP,"presence of particulate matter: customer complaint for a dark red, brown and black particulate floating inside vial."
+2,D-0009-2023,90828,Drugs,Class II,0.5949821181014024,FP,marketed without an approved nda/anda; unapproved new drug
+2,D-0037-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0040-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0047-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0033-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0025-2023,90959,Drugs,Class III,0.26192556963058006,FP,"defective delivery system: commercial implants do not meet the filed specification for the intended use, a few patients have experienced an issue with the implants that renders it non-functioning."
+2,D-0026-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0017-2023,90973,Drugs,Class II,0.1767063844015126,FP,chemical contamination and cgmp deviations: trace amounts of methanol found in one of the components during the manufacturing process.
+2,D-0043-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0070-2023,91149,Drugs,Class III,0.4456101526500433,FP,labeling: not elsewhere classified; the product is being recalled because of customer complaints that the primary vial label was missing a barcode.
+2,D-0055-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0046-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0050-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0034-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0049-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0051-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0031-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0038-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0054-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0044-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0048-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0057-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0069-2023,91149,Drugs,Class III,0.4456101526500433,FP,labeling: not elsewhere classified; the product is being recalled because of customer complaints that the primary vial label was missing a barcode.
+2,D-0041-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0053-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0067-2023,91084,Drugs,Class II,0.2316316791016557,FP,cgmp deviations: other lots of hand sanitizer are being recalled because they were manufactured under the same conditions as the product lot found to contain methanol.
+2,D-0030-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0029-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0027-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0056-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0042-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0036-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0028-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0016-2023,90973,Drugs,Class II,0.1767063844015126,FP,chemical contamination and cgmp deviations: trace amounts of methanol found in one of the components during the manufacturing process.
+2,D-0045-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0052-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0032-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0035-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0039-2023,90982,Drugs,Class II,0.22374095506563474,FP,lack of assurance of sterility: fda inspection found the recalled products were produced in a manner than cannot guarantee the sterility of the products purported to be sterile.
+2,D-0072-2023,91171,Drugs,Class II,0.3799239523441145,FP,subpotent drug
+2,D-0076-2023,91194,Drugs,Class II,0.1820927920017923,FP,lack of sterility assurance: bags have the potential to leak.
+2,D-0071-2023,91161,Drugs,Class II,0.1711497630842491,FP,defective delivery system: recalled lot was found to be out of specification for shear. shear is an attribute related to the adhesive properties of the transdermal patches.
+2,F-0394-2022,89213,Food,Class II,0.5759830348104245,FP,undeclared milk allergen
+2,F-0504-2022,89359,Food,Class II,0.18720823431907244,FP,product contained an ingredient that may be contaminated with small pieces of plastic.
+2,F-0356-2022,89148,Food,Class II,0.5697483113048296,FP,"frozen food development, lancaster, pa is initiating a recall of giant eagle, diced green peppers, 10 oz. poly bags and 22# cases (12/10 oz. bags per case) and bulk 22 lbs. bags because they tested positive for listeria monocytogenes."
+2,F-0396-2022,89220,Food,Class II,0.3418589765357041,FP,sandwich was made with non-fully cooked sausage.
+2,F-0365-2022,89237,Food,Class II,0.8450103556530522,FP,soycutash edamame may be contaminated with listeria monocytogenes.
+2,F-0395-2022,89213,Food,Class II,0.5759830348104245,FP,undeclared milk allergen
+2,F-0626-2022,89445,Food,Class II,0.30175708999384027,FP,under pasteurization. cheese product was made from one batch of milk that was under pasteurized.
+2,F-0634-2022,89424,Food,Class II,0.3251103428448491,FP,"the milk used in the cheese curd had been stored in a holding tank in excess of 72 hours, therefore exceeding the required 72 hour tank cleaning interval."
+2,F-0633-2022,89424,Food,Class II,0.3251103428448491,FP,"the milk used in the cheese curd had been stored in a holding tank in excess of 72 hours, therefore exceeding the required 72 hour tank cleaning interval."
+2,F-0620-2022,89363,Food,Class II,0.7667641701387795,FP,potential listeria monocytogenes contamination
+2,F-0624-2022,89445,Food,Class II,0.30175708999384027,FP,under pasteurization. cheese product was made from one batch of milk that was under pasteurized.
+2,F-0639-2022,89424,Food,Class II,0.3251103428448491,FP,"the milk used in the cheese curd had been stored in a holding tank in excess of 72 hours, therefore exceeding the required 72 hour tank cleaning interval."
+2,F-0632-2022,89424,Food,Class II,0.3251103428448491,FP,"the milk used in the cheese curd had been stored in a holding tank in excess of 72 hours, therefore exceeding the required 72 hour tank cleaning interval."
+2,F-0522-2022,89365,Food,Class II,0.39564110338760117,FP,product may contain undeclared milk.
+2,F-0734-2022,89523,Food,Class II,0.4834687950096317,FP,hazelnuts were packaged and mis-labeled as cashews. hazelnuts are visible through the package.
+2,F-0641-2022,89424,Food,Class II,0.3251103428448491,FP,"the milk used in the cheese curd had been stored in a holding tank in excess of 72 hours, therefore exceeding the required 72 hour tank cleaning interval."
+2,F-0637-2022,89424,Food,Class II,0.3251103428448491,FP,"the milk used in the cheese curd had been stored in a holding tank in excess of 72 hours, therefore exceeding the required 72 hour tank cleaning interval."
+2,F-0735-2022,89441,Food,Class II,0.688016637518852,FP,possible contamination of listeria monocytogenes in frozen chopped spinach.
+2,F-0619-2022,89320,Food,Class II,0.3602744586808387,FP,elevated levels of histamines found in fda consumer samples of frozen tuna steaks.
+2,F-0640-2022,89424,Food,Class II,0.3251103428448491,FP,"the milk used in the cheese curd had been stored in a holding tank in excess of 72 hours, therefore exceeding the required 72 hour tank cleaning interval."
+2,F-0615-2022,89403,Food,Class II,0.4103083150537675,FP,contains statement on label does not include all allergens - peanuts
+2,F-0636-2022,89424,Food,Class II,0.3251103428448491,FP,"the milk used in the cheese curd had been stored in a holding tank in excess of 72 hours, therefore exceeding the required 72 hour tank cleaning interval."
+2,F-0638-2022,89424,Food,Class II,0.3251103428448491,FP,"the milk used in the cheese curd had been stored in a holding tank in excess of 72 hours, therefore exceeding the required 72 hour tank cleaning interval."
+2,F-0521-2022,89273,Food,Class III,0.5152105450612835,FP,undeclared soy in tartar sauce. ingredients statement declares soybean oil.
+2,F-0733-2022,89480,Food,Class II,0.28578074526101954,FP,may contain elevated levels of coliform
+2,F-0520-2022,89273,Food,Class III,0.5152105450612835,FP,undeclared soy in tartar sauce. ingredients statement declares soybean oil.
+2,F-0635-2022,89424,Food,Class II,0.3251103428448491,FP,"the milk used in the cheese curd had been stored in a holding tank in excess of 72 hours, therefore exceeding the required 72 hour tank cleaning interval."
+2,F-0625-2022,89445,Food,Class II,0.30175708999384027,FP,under pasteurization. cheese product was made from one batch of milk that was under pasteurized.
+2,F-0737-2022,89578,Food,Class III,0.21943875039696017,FP,driscoll s identified specific lots of strawberries exceeding the united states maximum residual limit (mrl) for the pesticide etoxazole. analytical results included residue level between 1.20 to 1.28 ppm
+2,F-0642-2022,89424,Food,Class II,0.3251103428448491,FP,"the milk used in the cheese curd had been stored in a holding tank in excess of 72 hours, therefore exceeding the required 72 hour tank cleaning interval."
+2,F-0822-2022,89531,Food,Class II,0.5518184606984483,FP,potential to be contaminated with lead.
+2,F-0893-2022,89741,Food,Class II,0.23190642872817566,FP,during manufacturing pieces of hard clear plastic was found. upon investigation the source was identified as ice purchased from supplier.
+2,F-0891-2022,89741,Food,Class II,0.23190642872817566,FP,during manufacturing pieces of hard clear plastic was found. upon investigation the source was identified as ice purchased from supplier.
+2,F-0816-2022,89664,Food,Class II,0.5901299154992067,FP,"failure to declare product ingredients including allergens (eggs, wheat, milk, tree nuts)."
+2,F-0820-2022,89664,Food,Class II,0.5195347528735567,FP,"failure to declare product ingredients including allergens (eggs, wheat, milk)."
+2,F-0741-2022,89467,Food,Class II,0.26546778501553825,FP,undeclared allergen: wheat
+2,F-0888-2022,89741,Food,Class II,0.23190642872817566,FP,during manufacturing pieces of hard clear plastic was found. upon investigation the source was identified as ice purchased from supplier.
+2,F-0819-2022,89664,Food,Class II,0.5901299154992067,FP,"failure to declare product ingredients including allergens (eggs, wheat, milk, tree nuts)."
+2,F-0887-2022,89741,Food,Class II,0.23190642872817566,FP,during manufacturing pieces of hard clear plastic was found. upon investigation the source was identified as ice purchased from supplier.
+2,F-0851-2022,89690,Food,Class II,0.3521635431242843,FP,product being recalled due to potential metal fragment approximately 2-3mm in size.
+2,F-0876-2022,89724,Food,Class II,0.17358107347777363,FP,production process not approved for acidified foods.
+2,F-0894-2022,89741,Food,Class II,0.23190642872817566,FP,during manufacturing pieces of hard clear plastic was found. upon investigation the source was identified as ice purchased from supplier.
+2,F-0890-2022,89741,Food,Class II,0.23190642872817566,FP,during manufacturing pieces of hard clear plastic was found. upon investigation the source was identified as ice purchased from supplier.
+2,F-0877-2022,89724,Food,Class II,0.17358107347777363,FP,production process not approved for acidified foods.
+2,F-0824-2022,89537,Food,Class II,0.6470263025350674,FP,elevated levels of lead
+2,F-0895-2022,89741,Food,Class II,0.23190642872817566,FP,during manufacturing pieces of hard clear plastic was found. upon investigation the source was identified as ice purchased from supplier.
+2,F-0892-2022,89741,Food,Class II,0.23190642872817566,FP,during manufacturing pieces of hard clear plastic was found. upon investigation the source was identified as ice purchased from supplier.
+2,F-0817-2022,89664,Food,Class II,0.5901299154992067,FP,"failure to declare product ingredients including allergens (eggs, wheat, milk, tree nuts)."
+2,F-0882-2022,89752,Food,Class II,0.26546778501553825,FP,undeclared allergen - wheat
+2,F-0897-2022,89628,Food,Class II,0.6138918285913253,FP,"flow beverages inc., 33 lakeview ct., verona, va, 24482 is initiating a recall of flow alkaline spring water - organic lemon & ginger flavored water, 500 ml 12 units per case, lots 2023aug29 v5 and 2023aug29 v5 because of four (4) customer complaints of alleged adverse reactions following the consumption of flow organic lemon + ginger flavored water, 16.9 fl oz. (500 ml),"
+2,F-0805-2022,89586,Food,Class II,0.7665484210387129,FP,"raw, untreated flour tested positive for salmonella."
+2,F-0823-2022,89531,Food,Class II,0.5518184606984483,FP,potential to be contaminated with lead.
+2,F-0828-2022,89541,Food,Class II,0.5971446338955356,FP,elevated levels for lead.
+2,F-0875-2022,89724,Food,Class II,0.17358107347777363,FP,production process not approved for acidified foods.
+2,F-0889-2022,89741,Food,Class II,0.23190642872817566,FP,during manufacturing pieces of hard clear plastic was found. upon investigation the source was identified as ice purchased from supplier.
+2,F-0830-2022,89582,Food,Class II,0.5333630858797976,FP,california department of public health sampled product and found it to contain high levels of lead.
+2,F-0881-2022,89752,Food,Class II,0.26546778501553825,FP,undeclared allergen - wheat
+2,F-0879-2022,89724,Food,Class II,0.17358107347777363,FP,production process not approved for acidified foods.
+2,F-0885-2022,89752,Food,Class II,0.26546778501553825,FP,undeclared allergen - wheat
+2,F-0880-2022,89752,Food,Class II,0.26546778501553825,FP,undeclared allergen - wheat
+2,F-0886-2022,89752,Food,Class II,0.26546778501553825,FP,undeclared allergen - wheat
+2,F-0883-2022,89752,Food,Class II,0.26546778501553825,FP,undeclared allergen - wheat
+2,F-0906-2022,89806,Food,Class II,0.48969479905688174,FP,thai noodle salad kits is being recalled due to potential foreign material present in an ingredient.
+2,F-0896-2022,89628,Food,Class II,0.6138918285913253,FP,"flow beverages inc., 33 lakeview ct., verona, va, 24482 is initiating a recall of flow alkaline spring water - organic lemon & ginger flavored water, 500 ml 12 units per case, lots 2023aug29 v5 and 2023aug29 v5 because of four (4) customer complaints of alleged adverse reactions following the consumption of flow organic lemon + ginger flavored water, 16.9 fl oz. (500 ml),"
+2,F-0884-2022,89752,Food,Class II,0.26546778501553825,FP,undeclared allergen - wheat
+2,F-0804-2022,89593,Food,Class II,0.35817747120350013,FP,"pecans although listed in the ingredient statement, was omitted from the contains statement."
+2,F-0878-2022,89724,Food,Class II,0.17358107347777363,FP,production process not approved for acidified foods.
+2,F-0898-2022,89615,Food,Class II,0.24503484070338,FP,hazelnuts were declared in ingredient statement but not in contains statement.
+2,F-0818-2022,89664,Food,Class II,0.5901299154992067,FP,"failure to declare product ingredients including allergens (eggs, wheat, milk, tree nuts)."
+2,F-0960-2022,89865,Food,Class II,0.7216671795897268,FP,product contains undeclared sulfites.
+2,F-0914-2022,89748,Food,Class II,0.6896623192639724,FP,undeclared allergen- milk
+2,F-0982-2022,89962,Food,Class II,0.35165405509137326,FP,"immediate package (individual 16.9 fl oz bottle) is incorrectly labeled as the zero sugar variety, the product inside the bottle is the sugar containing variety"
+2,F-0966-2022,89884,Food,Class II,0.7216671795897268,FP,product contains undeclared sulfites.
+2,F-0969-2022,89770,Food,Class II,0.5763235929078352,FP,"this recall is a result of a supplier recalling an ingredient supplied to us, thai noodle salad. they identified the potential for it to be contaminated with pieces of clear plexiglass."
+2,F-0909-2022,89759,Food,Class II,0.2930938590911495,FP,cartons of spinach artichoke dip may contain chicken & broccoli.
+2,F-0992-2022,89927,Food,Class II,0.5190060290516236,FP,"a gluten free claim was inadvertently used on the lid of the container. however, the ingredient statement declares enriched wheat flour as an ingredient and the allergen information statement disclosed the presence of eggs, wheat, milk, soy, coconut, in bolded text."
+2,F-0997-2022,89926,Food,Class II,0.25018048033594903,FP,potential to contain small steel contaminants.
+2,F-0996-2022,89926,Food,Class II,0.25018048033594903,FP,potential to contain small steel contaminants.
+2,F-0916-2022,89748,Food,Class II,0.6896623192639724,FP,undeclared allergen- milk
+2,F-0963-2022,89772,Food,Class III,0.6129047281018998,FP,undeclared allergen - soy
+2,F-0995-2022,89926,Food,Class II,0.25018048033594903,FP,potential to contain small steel contaminants.
+2,F-0994-2022,89888,Food,Class II,0.4532379625638804,FP,milk is missing from the product's allergen contains statement
+2,F-1049-2022,89685,Food,Class II,0.8901563038649216,FP,product was manufactured with onions recalled for salmonella contamination.
+2,F-1067-2022,90043,Food,Class III,0.3263561053472478,FP,california department of pesticide regulation detected the presence of formetante hci. this pesticide has a non-tolerance for blackberries.
+2,F-1072-2022,90120,Food,Class II,0.17523193177840335,FP,potential foreign materials contamination.
+2,F-1012-2022,89996,Food,Class II,0.2952132405476283,FP,"product failed micro testing. firm sent product for destruction, but was redirected for sale through online store."
+2,F-1048-2022,89685,Food,Class II,0.8901563038649216,FP,product was manufactured with onions recalled for salmonella contamination.
+2,F-1073-2022,90096,Food,Class II,0.5565554134876091,FP,the firm was notified by a customer that the label does not declare pecans in its ingredient statement.
+2,F-1028-2022,89978,Food,Class II,0.6330420684038301,FP,possible contamination with salmonella typhimurium.
+2,F-1027-2022,89978,Food,Class II,0.6330420684038301,FP,possible contamination with salmonella typhimurium.
+2,F-1045-2022,89867,Food,Class II,0.7216671795897268,FP,product contains undeclared sulfites.
+2,F-1050-2022,89985,Food,Class II,0.6412505151721234,FP,a potato stick snack with a milk allergen was found in the o-organic sea salt popcorn line's recycle chute.
+2,F-1091-2022,90144,Food,Class II,0.5100774134928912,FP,undeclared milk and wheat
+2,F-1098-2022,90144,Food,Class II,0.5184359353634762,FP,undeclared milk
+2,F-1312-2022,90385,Food,Class III,0.44119469030122405,FP,"the third party contract manufacturer used a dextrose ingredient derived from wheat in one lot of the strawberry lemonade powder, which is not declared on the label."
+2,F-1279-2022,90287,Food,Class II,0.46210689213980954,FP,finished product potentially adulterated with insect filth.
+2,F-1075-2022,90169,Food,Class II,0.565775183134205,FP,undeclared allergen: milk. product label declares butter but does not list milk.
+2,F-1276-2022,90287,Food,Class II,0.46210689213980954,FP,finished product potentially adulterated with insect filth.
+2,F-1093-2022,90144,Food,Class II,0.5184359353634762,FP,undeclared milk
+2,F-1079-2022,90040,Food,Class I,0.1208787079998144,FN,undeclared wheat. label declares hot bean paste but does not declared wheat.
+2,F-1271-2022,90177,Food,Class III,0.46693527751589115,FP,"the ingredient list did not declare the preservatives (potassium sorbate, sodium benzoate) and food coloring (r40) in the product."
+2,F-1272-2022,90177,Food,Class III,0.4717641794079693,FP,"the ingredient list did not declare the preservatives (potassium sorbate, sodium benzoate) and food coloring (b1 and r40) in the product."
+2,F-1315-2022,90303,Food,Class II,0.3214317028264572,FP,the label does not declared milk as a sub-ingredient of butter
+2,F-1258-2022,90238,Food,Class II,0.667131300267093,FP,"trader joes branded southwestern chopped salad kits was found to contain the incorrect master pack. the master pack includes the allergens of soy and pistachio. soy was declared on the label, but pistachio was not."
+2,F-1322-2022,90349,Food,Class II,0.8403127180506348,FP,undeclared allergen (peanuts) from incorrect master pack. salad kit contains chopped roasted peanuts and peanut lime dressing.
+2,F-1278-2022,90287,Food,Class II,0.46210689213980954,FP,finished product potentially adulterated with insect filth.
+2,F-1095-2022,90144,Food,Class II,0.5184359353634762,FP,undeclared milk
+2,F-1096-2022,90144,Food,Class II,0.5184359353634762,FP,undeclared milk
+2,F-1273-2022,90177,Food,Class II,0.4953092623180678,FP,"the ingredient list did not declare the preservatives (potassium sorbate, sodium benzoate) and food coloring (y5 and r40) in the product."
+2,F-1275-2022,90287,Food,Class II,0.46210689213980954,FP,finished product potentially adulterated with insect filth.
+2,F-1097-2022,90144,Food,Class II,0.5100774134928912,FP,undeclared milk and wheat
+2,F-1345-2022,90294,Food,Class II,0.518321441169884,FP,burnt almond fudge ice cream was packaged into canadian vanilla tubs during the run of the burnt almond fudge. the canadian vanilla tubs do not list tree nut (almond) allergen in the ingredients list or contains statement leading to undeclared allergens.
+2,F-1277-2022,90287,Food,Class II,0.46210689213980954,FP,finished product potentially adulterated with insect filth.
+2,F-1099-2022,90144,Food,Class II,0.5184359353634762,FP,undeclared milk
+2,F-1092-2022,90144,Food,Class II,0.5100774134928912,FP,undeclared milk and wheat
+2,F-1094-2022,90144,Food,Class II,0.5184359353634762,FP,undeclared milk
+2,F-1274-2022,90287,Food,Class II,0.46210689213980954,FP,finished product potentially adulterated with insect filth.
+2,F-1132-2022,90173,Food,Class II,0.35761039835334113,FP,a limited quantity of cherry coca-cola zero sugar packaged in 12 oz cans were incorrectly labeled as cherry coca-cola due to a mislabeling issue. phenylalanine not declared on label.
+2,F-1472-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1495-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1474-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1452-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1432-2022,90517,Food,Class II,0.36175179805359103,FP,potential norovirus from iqf raspberries that were used as an ingredient in the products.
+2,F-1455-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1464-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1475-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1473-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1431-2022,90517,Food,Class II,0.36175179805359103,FP,potential norovirus from iqf raspberries that were used as an ingredient in the products.
+2,F-1479-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1454-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1460-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1490-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1387-2022,90418,Food,Class II,0.6357356402256362,FP,firm indicated that the product contains undeclared caffeine.
+2,F-1467-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1476-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1384-2022,90343,Food,Class II,0.6514358229395499,FP,milk contamination
+2,F-1468-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1457-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1419-2022,90540,Food,Class II,0.2895867581053337,FP,protein bar may be contaminated with plastic and paper foreign material
+2,F-1434-2022,90517,Food,Class II,0.36175179805359103,FP,potential norovirus from iqf raspberries that were used as an ingredient in the products.
+2,F-1466-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1469-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1456-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1488-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1421-2022,90300,Food,Class II,0.6183639089188238,FP,environmental samples positive for listeria.
+2,F-1487-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1458-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1477-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1482-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1478-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1420-2022,90300,Food,Class II,0.6183639089188238,FP,environmental samples positive for listeria.
+2,F-1427-2022,90300,Food,Class II,0.6183639089188238,FP,environmental samples positive for listeria.
+2,F-1483-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1386-2022,90497,Food,Class II,0.3504373696479311,FP,the product was mislabeled as vegan product but contains anchovies
+2,F-1499-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1382-2022,90249,Food,Class II,0.3602330479988416,FP,"undeclared allergens: soybean oil, soy lecithin and sodium metabisulfite."
+2,F-1422-2022,90300,Food,Class II,0.6183639089188238,FP,environmental samples positive for listeria.
+2,F-1463-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1465-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1423-2022,90300,Food,Class II,0.6183639089188238,FP,environmental samples positive for listeria.
+2,F-1480-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1426-2022,90300,Food,Class II,0.6183639089188238,FP,environmental samples positive for listeria.
+2,F-1494-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1433-2022,90517,Food,Class II,0.36175179805359103,FP,potential norovirus from iqf raspberries that were used as an ingredient in the products.
+2,F-1496-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1435-2022,90517,Food,Class II,0.36175179805359103,FP,potential norovirus from iqf raspberries that were used as an ingredient in the products.
+2,F-1459-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1461-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1451-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1491-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1429-2022,90517,Food,Class II,0.36175179805359103,FP,potential norovirus from iqf raspberries that were used as an ingredient in the products.
+2,F-1471-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1481-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1498-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1492-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1385-2022,90343,Food,Class II,0.6514358229395499,FP,milk contamination
+2,F-1497-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1484-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1485-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1493-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1486-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1430-2022,90517,Food,Class II,0.36175179805359103,FP,potential norovirus from iqf raspberries that were used as an ingredient in the products.
+2,F-1425-2022,90300,Food,Class II,0.6183639089188238,FP,environmental samples positive for listeria.
+2,F-1453-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1424-2022,90300,Food,Class II,0.6183639089188238,FP,environmental samples positive for listeria.
+2,F-1470-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1415-2022,90388,Food,Class II,0.1942697436321941,FP,elevated levels of thallium (heavy metal)
+2,F-1489-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1462-2022,90158,Food,Class II,0.6792665898190452,FP,"products may potentially contain one or more of the following undeclared tree nuts: pecans, almonds, coconut, macadamia nuts, & walnuts."
+2,F-1539-2022,90614,Food,Class II,0.4242499722894051,FP,elevated levels of lead detected as a result of testing conducted by maryland department of health.
+2,F-1552-2022,90612,Food,Class II,0.22216842380885113,FP,the firm was notified by their rice supplier that the product may contain small pieces of glass.
+2,F-1512-2022,90556,Food,Class III,0.49434551937176846,FP,potential to contain hairy nightshade.
+2,F-1580-2022,90656,Food,Class II,0.6531847375094644,FP,potential to be contaminated with salmonella.
+2,F-1578-2022,90663,Food,Class III,0.22395877504409697,FP,cumin mislabeled as cinnamon
+2,F-1538-2022,90592,Food,Class II,0.30690137501910364,FP,"the product may contain trace amounts of coconut, which is not declared on the labeling. laboratory analysis was unable to detect any coconut allergen, however the firm has decided to recall out of an abundance of caution."
+2,F-1509-2022,90501,Food,Class III,0.36865681308436243,FP,sauce found to have a ph higher than specifications.
+2,F-1553-2022,90612,Food,Class II,0.22216842380885113,FP,the firm was notified by their rice supplier that the product may contain small pieces of glass.
+2,F-1510-2022,90640,Food,Class II,0.7255839860324365,FP,listeria monocytogenes contamination.
+2,F-1722-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1682-2022,90636,Food,Class II,0.40596105985155845,FP,"firm received complaints of leaking cups, black liquid, and black particulates in the 24% sucrose solution."
+2,F-1712-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1678-2022,90732,Food,Class III,0.19737632253556833,FP,undeclared wheat starch sub-ingredient found in the asafoetida used in the products
+2,F-1715-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1709-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1710-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1708-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1716-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1719-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1677-2022,90621,Food,Class II,0.4846716936416618,FP,undeclared oats
+2,F-1680-2022,90732,Food,Class III,0.19737632253556833,FP,undeclared wheat starch sub-ingredient found in the asafoetida used in the products
+2,F-1707-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1683-2022,90770,Food,Class II,0.34713589852669696,FP,the firm stated that pecan pieces were packaged in pouches labeled as walnuts.
+2,F-1713-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1738-2022,90779,Food,Class III,0.3665423760729423,FP,the outer wraps match the liquid in the can (zero sugar - mountain dew major melon) however the primary package (can) is incorrect (full sugar mountain dew major melon). product inside can matches the product/nutritional panel on the point-of-sale outer container wrap.
+2,F-1681-2022,90732,Food,Class III,0.19737632253556833,FP,undeclared wheat starch sub-ingredient found in the asafoetida used in the products
+2,F-1720-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1706-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1711-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1718-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1679-2022,90732,Food,Class III,0.19737632253556833,FP,undeclared wheat starch sub-ingredient found in the asafoetida used in the products
+2,F-1717-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1723-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1721-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-1729-2022,90745,Food,Class II,0.5986102102976002,FP,contains undeclared milk.
+2,F-1714-2022,90802,Food,Class II,0.5636742224909307,FP,products may be contaminated with cronobacter sakazakii and/or clostridium botulinum
+2,F-0068-2023,90975,Food,Class II,0.21608395973074263,FP,during an internal inspection the firm discovered that several products may contain soy lecithin which is not declared on the labels.
+2,F-0035-2023,90829,Food,Class II,0.5949931309256784,FP,undeclared allergen; fish (anchovy)
+2,F-1808-2022,90564,Food,Class III,0.322343066179981,FP,baked bean product contains excessive amount of potassium sorbate
+2,F-0039-2023,90881,Food,Class II,0.28829449093363685,FP,bacterial spoilage in cottage cheese
+2,F-0031-2023,90902,Food,Class II,0.28096757769056974,FP,high bacterial growth within products
+2,F-0070-2023,90975,Food,Class II,0.21608395973074263,FP,during an internal inspection the firm discovered that several products may contain soy lecithin which is not declared on the labels.
+2,F-0001-2023,90878,Food,Class II,0.1900505207857095,FP,the product contain foreign matter (metal particles).
+2,F-0040-2023,90881,Food,Class II,0.28829449093363685,FP,bacterial spoilage in cottage cheese
+2,F-0032-2023,90902,Food,Class II,0.28096757769056974,FP,high bacterial growth within products
+2,F-0065-2023,90975,Food,Class II,0.21608395973074263,FP,during an internal inspection the firm discovered that several products may contain soy lecithin which is not declared on the labels.
+2,F-0041-2023,90881,Food,Class II,0.28829449093363685,FP,bacterial spoilage in cottage cheese
+2,F-0003-2023,90851,Food,Class II,0.7184836217871072,FP,product contains undeclared peanuts.
+2,F-0037-2023,90863,Food,Class III,0.25529986160384804,FP,"physical appearance of bottle of g-pre protein was atypical. once opened, unusual odor was noticed and atypical bubbles were present."
+2,F-0042-2023,90881,Food,Class II,0.28829449093363685,FP,bacterial spoilage in cottage cheese
+2,F-0002-2023,90806,Food,Class II,0.37129390719254457,FP,product does not declare the allergens of wheat and soy on label.
+2,F-0066-2023,90975,Food,Class II,0.21608395973074263,FP,during an internal inspection the firm discovered that several products may contain soy lecithin which is not declared on the labels.
+2,F-0030-2023,90902,Food,Class II,0.28096757769056974,FP,high bacterial growth within products
+2,F-0069-2023,90975,Food,Class II,0.21608395973074263,FP,during an internal inspection the firm discovered that several products may contain soy lecithin which is not declared on the labels.
+2,F-0067-2023,90975,Food,Class II,0.21608395973074263,FP,during an internal inspection the firm discovered that several products may contain soy lecithin which is not declared on the labels.
+2,F-1792-2022,90810,Food,Class II,0.41263576891708453,FP,"product contains undeclared sugar. full sugar root beer was packaged in bottles labeled ""sugar free"""
+2,F-1794-2022,90822,Food,Class II,0.4796198873067769,FP,undeclared tree nut: coconut
+2,F-0156-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0099-2023,90617,Food,Class II,0.5250853548680607,FP,label does not indicate milk on the label.
+2,F-0160-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0101-2023,90617,Food,Class II,0.5250853548680607,FP,label does not indicate milk on the label.
+2,F-0158-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0157-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0073-2023,90894,Food,Class II,0.2767723303159795,FP,product has elevated level of lead.
+2,F-0161-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0100-2023,90617,Food,Class II,0.5250853548680607,FP,label does not indicate milk on the label.
+2,F-0142-2023,91082,Food,Class II,0.30458983813719903,FP,"label contains ""gluten free"" claim but product contains wheat and barley which are declared on the label."
+2,F-0095-2023,90617,Food,Class II,0.5250853548680607,FP,label does not indicate milk on the label.
+2,F-0072-2023,90894,Food,Class II,0.2767723303159795,FP,product has elevated level of lead.
+2,F-0159-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0098-2023,90617,Food,Class II,0.5250853548680607,FP,label does not indicate milk on the label.
+2,F-0093-2023,90617,Food,Class II,0.5250853548680607,FP,label does not indicate milk on the label.
+2,F-0096-2023,90617,Food,Class II,0.5254313200291805,FP,label does not indicate milk and wheat on the label.
+2,F-0166-2023,91107,Food,Class II,0.24520253743872383,FP,product label does not declare the correct amount of caffeine.
+2,F-0165-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0105-2023,90617,Food,Class II,0.3173636848200244,FP,label does not indicate wheat on the label.
+2,F-0162-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0133-2023,90963,Food,Class II,0.25338708281802563,FP,ccp deviation: improper cooling/refrigeration
+2,F-0103-2023,90617,Food,Class II,0.5250853548680607,FP,label does not indicate milk on the label.
+2,F-0147-2023,91093,Food,Class I,0.14727770473143698,FN,undeclared wheat
+2,F-0164-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0097-2023,90617,Food,Class II,0.5254313200291805,FP,label does not indicate milk and wheat on the label.
+2,F-0094-2023,90617,Food,Class II,0.5250853548680607,FP,label does not indicate milk on the label.
+2,F-0150-2023,91116,Food,Class II,0.3803311349989909,FP,gluten free flourless chocolate torte mislabeled with triple berry streusel cheesecake label resulting in undeclared soy due to soy lecithin ingredient.
+2,F-0155-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0106-2023,90617,Food,Class II,0.5250853548680607,FP,label does not indicate milk on the label.
+2,F-0104-2023,90617,Food,Class II,0.5250853548680607,FP,label does not indicate milk on the label.
+2,F-0154-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0102-2023,90617,Food,Class II,0.5250853548680607,FP,label does not indicate milk on the label.
+2,F-0163-2023,91003,Food,Class II,0.23325900978415906,FP,compromised seal integrity which could lead to spoilage
+2,F-0192-2023,91153,Food,Class II,0.6413781095704189,FP,undeclared sulfites
+2,F-0194-2023,91131,Food,Class II,0.2817362370495732,FP,"the product labeling does not list sub-ingredients which contains milk, not declared in the ingredients or contains statement."
+2,F-0193-2023,91131,Food,Class II,0.2817362370495732,FP,"the product labeling does not list sub-ingredients which contains milk, not declared in the ingredients or contains statement."
+2,F-0179-2023,91118,Food,Class III,0.4104573565394945,FP,presence of coliform found in 3rd party lab samples
+2,F-0195-2023,91191,Food,Class II,0.34213782031309853,FP,canned sardines in tomato sauce recalled due to high levels of histamine.
+3,D-0128-2023,91198,Drugs,Class II,0.22255431802621647,FP,subpotent drug: testing results below the defined limit for the epinephrine portion of this product.
+3,D-0095-2023,91406,Drugs,Class II,0.6967256659645369,FP,presence of particulate matter: customer complaint of dark particles found inside the vial
+3,D-0129-2023,91198,Drugs,Class II,0.22255431802621647,FP,subpotent drug: testing results below the defined limit for the epinephrine portion of this product.
+3,D-0127-2023,91198,Drugs,Class II,0.22255431802621647,FP,subpotent drug: testing results below the defined limit for the epinephrine portion of this product.
+3,D-0162-2023,91441,Drugs,Class III,0.2403667685396088,FP,mismatching of the embossing on the tablets (t7) with the embossing mentioned in the package insert (ml63) in the distributed bottles.
+3,D-0179-2023,91381,Drugs,Class I,0.09575837881039512,FN,discoloration: product complaints of the repackaged epinephrine api being discolored which could result in less effective product
+3,D-0180-2023,91381,Drugs,Class I,0.09575837881039512,FN,discoloration: product complaints of the repackaged epinephrine api being discolored which could result in less effective product
+3,D-0468-2023,91879,Drugs,Class II,0.4633906352023438,FP,labeling: label mix-up
+3,D-0569-2023,92140,Drugs,Class II,0.3986490536225341,FP,presence of particulate matter: a piece of glass was found in a prefilled syringe.
+3,D-0541-2023,92089,Drugs,Class II,0.7657948555403491,FP,marketed without an approved nda/anda
+3,D-0771-2023,92329,Drugs,Class II,0.2326599971252344,FP,sub-potent drug
+3,D-0918-2023,92639,Drugs,Class II,0.8792845571625796,FP,presence of particulate matter: particulate matter identified as fiber.
+3,D-0917-2023,92639,Drugs,Class II,0.8792845571625796,FP,presence of particulate matter: particulate matter identified as fiber.
+3,D-1081-2023,92588,Drugs,Class I,0.004937573253149618,FN,failed stability specification and failed impurities/degradation specifications: out of specification for inactive content ascorbic acid and mthfrc-7impurity test
+3,D-1084-2023,92835,Drugs,Class II,0.38238261585124406,FP,"labeling: label mix-up: some hello wild strawberry fluoride toothpaste, packaged in cartons labeled as hello wild strawberry fluoride toothpaste were incorrectly filled in tubes labeled as hello fresh watermelon fluoride free toothpaste."
+3,D-0941-2023,92581,Drugs,Class II,0.19002805855001054,FP,defective delivery system
+3,D-0049-2024,93101,Drugs,Class I,0.0804108862373679,FN,"presence of foreign tablets/capsules: there is a potential presence of oxycodone hcl tablets, usp 5 mg in bottles."
+3,D-0042-2024,93113,Drugs,Class I,0.07322976694321184,FN,cross contamination with other products: potential cross-contamination of ibrexafungerp citrate drug substance with ezetimibe (a non-antibacterial beta-lactam compound).
+3,D-0069-2024,93150,Drugs,Class II,0.639084071516452,FP,microbial contamination of non-sterile products
+3,D-0068-2024,93150,Drugs,Class II,0.639084071516452,FP,microbial contamination of non-sterile products
+3,D-0153-2024,93224,Drugs,Class I,0.10623792917055112,FN,failed content uniformity specifications
+3,D-0124-2024,93368,Drugs,Class II,0.3228556743266794,FP,labeling: label mix-up-indomethacin bottles may be labeled as naproxen
+3,D-0123-2024,93368,Drugs,Class II,0.3228556743266794,FP,labeling: label mix-up-indomethacin bottles may be labeled as naproxen
+3,D-0140-2024,93316,Drugs,Class III,0.41095568744689087,FP,product mix-up: incorrect product formulation
+3,F-0263-2023,91329,Food,Class II,0.17168967186414885,FP,due to presence of mold (aspergillus brasiliensis) and ochratoxin a.
+3,F-0257-2023,91234,Food,Class II,0.5217710123703778,FP,label does not include the common name for the allergens milk and wheat
+3,F-0259-2023,91234,Food,Class II,0.5217710123703778,FP,label does not include the common name for the allergens milk and wheat
+3,F-0254-2023,91422,Food,Class II,0.20133872175597847,FP,product test results found the product to have elevated patulin levels
+3,F-0308-2023,91424,Food,Class II,0.61739500269106,FP,possible contamination with listeria monocytogenes in frozen manicotti pasta.
+3,F-0256-2023,91234,Food,Class II,0.5217710123703778,FP,label does not include the common name for the allergens milk and wheat
+3,F-0228-2023,91425,Food,Class II,0.6734224815601568,FP,"sodium caseinate declared, milk undeclared"
+3,F-0226-2023,91166,Food,Class II,0.18260445851030918,FP,possible pathogen grown and toxin formation in salmon products
+3,F-0258-2023,91234,Food,Class II,0.5217710123703778,FP,label does not include the common name for the allergens milk and wheat
+3,F-0260-2023,91234,Food,Class II,0.5217710123703778,FP,label does not include the common name for the allergens milk and wheat
+3,F-0261-2023,91234,Food,Class II,0.5217710123703778,FP,label does not include the common name for the allergens milk and wheat
+3,F-0225-2023,91166,Food,Class II,0.18260445851030918,FP,possible pathogen grown and toxin formation in salmon products
+3,F-0246-2023,91352,Food,Class II,0.5424991043087621,FP,almond-based product was packaged in tubs labeled as oat-based with almond based lid
+3,F-0262-2023,91234,Food,Class II,0.5217710123703778,FP,label does not include the common name for the allergens milk and wheat
+3,F-0255-2023,91349,Food,Class II,0.4719977453372419,FP,product contains undeclared sulfites (7.32 mg/serving)
+3,F-0353-2023,91615,Food,Class III,0.5014810174669158,FP,undeclared soy
+3,F-0321-2023,91407,Food,Class II,0.4526590783806969,FP,undeclared wheat and milk allergens
+3,F-0314-2023,91374,Food,Class II,0.5339570480989057,FP,undeclared milk
+3,F-0318-2023,91076,Food,Class II,0.3805049650367057,FP,product contains undeclared sulfites (4.11 mg/serving).
+3,F-0333-2023,91497,Food,Class II,0.9401055292535319,FP,undeclared soy and egg
+3,F-0340-2023,91515,Food,Class II,0.8973380200381035,FP,raw material tested positive for cronobacter sakazakii.
+3,F-0317-2023,91382,Food,Class II,0.8231911532517955,FP,product(s) may be contaminated with salmonella.
+3,F-0316-2023,91382,Food,Class II,0.8231911532517955,FP,product(s) may be contaminated with salmonella.
+3,F-0355-2023,91622,Food,Class II,0.22273599785019943,FP,white chocolate guava cheesecake is recalled because soy lecithin and coconut are not declared in the contains statement.
+3,F-0322-2023,91377,Food,Class II,0.3673775710437649,FP,product recalled due to undeclared niacin.
+3,F-0320-2023,91407,Food,Class II,0.4526590783806969,FP,undeclared wheat and milk allergens
+3,F-0323-2023,91377,Food,Class II,0.3673775710437649,FP,product recalled due to undeclared niacin.
+3,F-0343-2023,91536,Food,Class III,0.7266065047662963,FP,cookies may contain undeclared peanut residue.
+3,F-0315-2023,91421,Food,Class II,0.5349841990635109,FP,product may contain undeclared almonds.
+3,F-0388-2023,91502,Food,Class III,0.8607301979887901,FP,"corim industries, 1112 industrial parkway, brick, nj 08724 is initiating a recall of agglomerated peanut butter hot chocolate, peanut butter cappuccino, 500lb sacks; single serve cups (15g), single serve packets (28g) because of undeclared peanut allergen."
+3,F-0624-2023,91640,Food,Class III,0.23944004783734682,FP,contains cyclamate
+3,F-0385-2023,91669,Food,Class II,0.7262308153641802,FP,"undeclared milk and soy. the milk and soy allergens are listed in the ""may contains"" statement, but are not included in the ""contains"" statement."
+3,F-0586-2023,91605,Food,Class III,0.2835326017412633,FP,firm did not list sub-ingredients. all major allergens were listed in contains statement and/or ingredient list.
+3,F-0362-2023,91648,Food,Class II,0.4060716634836956,FP,"garlic, parmesan, cracked black pepper hazelnuts product is recalled due to undeclared milk."
+3,F-0642-2023,91699,Food,Class II,0.2001042891018892,FP,the allergen of coconut was not declared on the label.
+3,F-0645-2023,91791,Food,Class II,0.328867811732634,FP,outer package is mislabeled and does not declare tree nuts (pecans).
+3,F-0391-2023,91655,Food,Class II,0.22901642399712618,FP,dried fish bones were found in product.
+3,F-0595-2023,91605,Food,Class II,0.4221799736387091,FP,firm did not list sub-ingredients. undeclared hazelnut. remaining major allergens were listed in contains statement and/or ingredient list.
+3,F-0596-2023,91605,Food,Class III,0.17739539221412262,FP,firm did not list sub-ingredients. undeclared yellow 5 and 6; red 40. remaining major allergens were listed in contains statement and/or ingredient list.
+3,F-0604-2023,91605,Food,Class II,0.6254158853352878,FP,"missing ingredient statement. undeclared milk, eggs, wheat, soy, red 40"
+3,F-0390-2023,91502,Food,Class III,0.8607301979887901,FP,"corim industries, 1112 industrial parkway, brick, nj 08724 is initiating a recall of agglomerated peanut butter hot chocolate, peanut butter cappuccino, 500lb sacks; single serve cups (15g), single serve packets (28g) because of undeclared peanut allergen."
+3,F-0598-2023,91605,Food,Class III,0.24724804290564453,FP,firm did not list sub-ingredients. undeclared red 40. remaining major allergens were listed in contains statement and/or ingredient list.
+3,F-0627-2023,91699,Food,Class II,0.2001042891018892,FP,the allergen of coconut was not declared on the label.
+3,F-0414-2023,91619,Food,Class III,0.8676576083929678,FP,organic brussel sprouts tested positive for chlorpyrifos by the state of california
+3,F-0592-2023,91605,Food,Class III,0.24724804290564453,FP,firm did not list sub-ingredients. undeclared red 40. remaining major allergens were listed in contains statement and/or ingredient list.
+3,F-0626-2023,91699,Food,Class II,0.2001042891018892,FP,the allergen of coconut was not declared on the label.
+3,F-0636-2023,91699,Food,Class II,0.2001042891018892,FP,the allergen of coconut was not declared on the label.
+3,F-0590-2023,91605,Food,Class II,0.19335653986723905,FP,firm did not list sub-ingredients. undeclared blue 1 and 2; yellow 5 and 6; red 4 and 40.
+3,F-0641-2023,91699,Food,Class II,0.2001042891018892,FP,the allergen of coconut was not declared on the label.
+3,F-0631-2023,91699,Food,Class I,0.13948763915047296,FN,the allergen of wheat was not declared on the label.
+3,F-0602-2023,91605,Food,Class III,0.2835326017412633,FP,firm did not list sub-ingredients. all major allergens were listed in contains statement and/or ingredient list.
+3,F-0630-2023,91699,Food,Class I,0.13948763915047296,FN,the allergen of wheat was not declared on the label.
+3,F-0594-2023,91605,Food,Class III,0.2835326017412633,FP,firm did not list sub-ingredients. all major allergens were listed in contains statement and/or ingredient list.
+3,F-0606-2023,91605,Food,Class III,0.2835326017412633,FP,firm did not list sub-ingredients. all major allergens were listed in contains statement and/or ingredient list.
+3,F-0584-2023,91605,Food,Class II,0.21392364718503895,FP,"firm did not list sub-ingredients. undeclared espresso, yellow 5 and yellow 6."
+3,F-0599-2023,91605,Food,Class II,0.2815360141235609,FP,"missing ingredient statement. undeclared milk, egg, wheat, soy, red 40, red 3, yellow 5, yellow 6, blue 1"
+3,F-0644-2023,91699,Food,Class II,0.2001042891018892,FP,the allergen of coconut was not declared on the label.
+3,F-0634-2023,91699,Food,Class II,0.2001042891018892,FP,the allergen of coconut was not declared on the label.
+3,F-0635-2023,91699,Food,Class I,0.13948763915047296,FN,the allergen of wheat was not declared on the label.
+3,F-0603-2023,91605,Food,Class III,0.2835326017412633,FP,firm did not list sub-ingredients. all major allergens were listed in contains statement and/or ingredient list.
+3,F-0360-2023,91648,Food,Class II,0.380619511316794,FP,creme brulee cashews product is recalled due to undeclared walnut.
+3,F-0620-2023,91761,Food,Class III,0.47025235747813077,FP,peanut contamination (in sub ingredient)
+3,F-0418-2023,91620,Food,Class II,0.4046693549034608,FP,cereal bar may be contaminated with tobacco beetles.
+3,F-0585-2023,91605,Food,Class III,0.2835326017412633,FP,firm did not list sub-ingredients. all major allergens were listed in contains statement and/or ingredient list.
+3,F-0622-2023,91761,Food,Class III,0.47025235747813077,FP,peanut contamination (in sub ingredient)
+3,F-0649-2023,91746,Food,Class III,0.42683630628259334,FP,product was found to have milk not declared on the ingredient label
+3,F-0639-2023,91699,Food,Class II,0.2001042891018892,FP,the allergen of coconut was not declared on the label.
+3,F-0637-2023,91699,Food,Class II,0.2001042891018892,FP,the allergen of coconut was not declared on the label.
+3,F-0389-2023,91502,Food,Class III,0.8607301979887901,FP,"corim industries, 1112 industrial parkway, brick, nj 08724 is initiating a recall of agglomerated peanut butter hot chocolate, peanut butter cappuccino, 500lb sacks; single serve cups (15g), single serve packets (28g) because of undeclared peanut allergen."
+3,F-0387-2023,91502,Food,Class III,0.8607301979887901,FP,"corim industries, 1112 industrial parkway, brick, nj 08724 is initiating a recall of agglomerated peanut butter hot chocolate, peanut butter cappuccino, 500lb sacks; single serve cups (15g), single serve packets (28g) because of undeclared peanut allergen."
+3,F-0375-2023,91490,Food,Class II,0.20229826775578566,FP,almond listed on the ingredient label but is not in contains statement.
+3,F-0605-2023,91605,Food,Class II,0.42238487259021956,FP,"label does not list sub ingredients that include allergens. label states, ""may contain tree nuts"" when the product actually contains almonds."
+3,F-0593-2023,91605,Food,Class III,0.2835326017412633,FP,firm did not list sub-ingredients. all major allergens were listed in contains statement and/or ingredient list.
+3,F-0365-2023,91648,Food,Class II,0.4974842756325294,FP,white chocolate raspberry cashews product is recalled due to undeclared milk and soy lecithin.
+3,F-0621-2023,91761,Food,Class III,0.47025235747813077,FP,peanut contamination (in sub ingredient)
+3,F-0591-2023,91605,Food,Class III,0.2835326017412633,FP,firm did not list sub-ingredients. all major allergens were listed in contains statement and/or ingredient list.
+3,F-0632-2023,91699,Food,Class I,0.16894479698696563,FN,"the allergen of wheat was not declared on the label. (firm stated that soy was not declared as well, but upon review, soy was listed on the ingredient label)"
+3,F-0413-2023,91599,Food,Class III,0.6370840331282259,FP,"incorrect ingredients label on back of product shows ""contains: rbst-free dairy, cage-free eggs, and soy"" when the product does not. this statement is found above ""made in a facility that uses dairy, eggs and soy."""
+3,F-0583-2023,91651,Food,Class II,0.4027365667057677,FP,"product contains black tea, resulting in caffeine being undeclared."
+3,F-0386-2023,91598,Food,Class II,0.1801799273986147,FP,"improper labeling: product contains shellfish, but is labeled as ""may contain shellfish."""
+3,F-0600-2023,91605,Food,Class III,0.24724804290564453,FP,firm did not list sub-ingredients. undeclared red 40. remaining major allergens were listed in contains statement and/or ingredient list.
+3,F-0597-2023,91605,Food,Class II,0.1765366971485452,FP,firm did not list sub-ingredients. undeclared yellow 5 and blue 1. remaining major allergens were listed in contains statement and/or ingredient list.
+3,F-0675-2023,91798,Food,Class II,0.4041085769853521,FP,"seasoned dried pollack was recalled due to undeclared fish (pollack), wheat, soybean."
+3,F-0665-2023,91798,Food,Class II,0.4487442931670814,FP,"stir-fried kimchi was recalled due to undeclared fish (anchovy), shrimp, wheat, and sesame oil."
+3,F-0653-2023,91798,Food,Class II,0.20628482436670437,FP,"seasoned pickled radish was recalled due to undeclared wheat, sesame, and y5."
+3,F-0682-2023,91798,Food,Class II,0.39159987640242705,FP,hot pepper in soy sauce was recalled due to undeclared soybean and wheat.
+3,F-0673-2023,91798,Food,Class II,0.4028956995506591,FP,"wild leek was recalled due to undeclared soybean, wheat, and fish (anchovy)."
+3,F-0658-2023,91798,Food,Class II,0.6578917968028039,FP,"stir-fried fish cake was recalled due to undeclared soybean, wheat, fish (golden threadfin bream, hairtail), and sesame."
+3,F-0670-2023,91798,Food,Class II,0.5745585543320512,FP,"seasoned peanut was recalled due to undeclared peanut, soybean, wheat, and sesame seeds."
+3,F-0677-2023,91798,Food,Class II,0.7358135325571318,FP,"seasoned fish meat was recalled due to undeclared fish (pollock, golden threadfin bream, hairtail, lizard fish), wheat, and soy bean."
+3,F-0674-2023,91798,Food,Class II,0.5081165256540191,FP,"seasoned radish sliced was recalled due to undeclared fish (anchovy, big eye herring), crustacean (shrimp), sesame."
+3,F-0672-2023,91798,Food,Class II,0.38371621055490085,FP,seasoned garlic stem was recalled due to undeclared fish (anchovy) and sesame seeds.
+3,F-0676-2023,91798,Food,Class II,0.4309559808966705,FP,"seasoned crab recalled due to undeclared crab, sesame seeds, and fish (anchovy)."
+3,F-0656-2023,91798,Food,Class II,0.4025534251015254,FP,seasoned radish (shredded) was recalled due to undeclared fish (anchovy) and wheat.
+3,F-0741-2023,91886,Food,Class II,0.21844482222763545,FP,a shard of glass being found in one of the jars.
+3,F-0746-2023,91945,Food,Class III,0.5453130859086011,FP,"package actually contains ""coffee chili rub"" resulting in sea salt, ancho chile, espresso beans, mustard, coriander, ginger, oregano, chipotle chile being undeclared on the label"
+3,F-0654-2023,91798,Food,Class II,0.47298658074959127,FP,"stir-fried anchovy was recalled due to undeclared wheat, soybean, fish (anchovy), and sesame."
+3,F-0655-2023,91798,Food,Class II,0.38119528807027236,FP,seasoned pollack roe was recalled due to undeclared fish (pollock) and r40.
+3,F-0664-2023,91798,Food,Class II,0.4488639118805247,FP,seasoned vegetables (cirsium setidens) was recalled due to undeclared soy and wheat.
+3,F-0733-2023,91571,Food,Class II,0.3301147997350448,FP,"product labeled and intended to mitigate, prevent, or treat covid-19"
+3,F-0678-2023,91798,Food,Class II,0.17015355078845057,FP,seasoned lotus root was recalled due to undeclared soybean and wheat.
+3,F-0661-2023,91798,Food,Class II,0.8072486252616459,FP,seasoned nut was recalled due to undeclared peanut and walnut.
+3,F-0660-2023,91798,Food,Class II,0.5421354479706391,FP,"perilla leaves in soy sauce was recalled due to undeclared wheat, soybean, and fish (anchovy)."
+3,F-0669-2023,91798,Food,Class II,0.5029261957753458,FP,"perilla leaves in soybean paste was recalled due to undeclared soybean, wheat, fish (anchovy, big eye herring), and shrimp."
+3,F-0667-2023,91798,Food,Class II,0.2316650576574317,FP,"seasoned perilla leaves was recalled due to undeclared sesame seeds, soybean, wheat, fish (anchovy), and shrimp."
+3,F-0657-2023,91798,Food,Class II,0.6031580341454461,FP,"radish kimchi was recalled due to undeclared fish (anchovy, sardinella) and shrimp."
+3,F-0668-2023,91798,Food,Class II,0.21997367604015652,FP,"seasoned vegetable (deodeok) was recalled due to undeclared wheat, fish (anchovy), and sesame seeds."
+3,F-0679-2023,91798,Food,Class III,0.17523836956940972,FP,cucumber pickle was removed because the firm provided the updated ingredients statement to consignees. product does not contain any allergens.
+3,F-0662-2023,91798,Food,Class II,0.4522768401986903,FP,seasoned korean lettuce was recalled due to undeclared fish (anchovy).
+3,F-0681-2023,91798,Food,Class II,0.2576964103124818,FP,"seasoned green laver was recalled due to undeclared soybean, wheat, fish (anchovy), and sesame seeds."
+3,F-0666-2023,91798,Food,Class III,0.27236654715065645,FP,seasoned garlic with salt and vinegar was removed because the firm provided the updated ingredients statement to consignees. product does not contain any allergens.
+3,F-0803-2023,92022,Food,Class II,0.40683641361361456,FP,undeclared cashew
+3,F-0747-2023,91945,Food,Class III,0.43934952012143735,FP,"package contains ""bacon glaze"" resulting in: demerara sugar, honey granules, maple sugar, cinnamon, all spice, clove, parsley being undeclared on the label"
+3,F-0696-2023,91939,Food,Class III,0.3449722935776511,FP,product was found to have the incorrect crustacean named on products
+3,F-0663-2023,91798,Food,Class II,0.33731539197975857,FP,seasoned hot pepper leaves was recalled due to undeclared fish (anchovy) and sesame seeds.
+3,F-0680-2023,91798,Food,Class II,0.5536069513795839,FP,"stir-fried dried squid was recalled due to undeclared milk, wheat, and soybean."
+3,F-0695-2023,91939,Food,Class III,0.3449722935776511,FP,product was found to have the incorrect crustacean named on products
+3,F-0659-2023,91798,Food,Class II,0.35399031439740547,FP,"spicy cucumber salad was recalled due to undeclared sesame seeds, fish (anchovy), and wheat."
+3,F-0846-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0908-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0888-2023,92200,Food,Class III,0.20739853347857817,FP,"soy sauce (soy and wheat) are declared in the ingredients statement of the wakame seaweed salad, but the contains statement declares soy and sesame (no wheat)."
+3,F-0913-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0926-2023,92122,Food,Class II,0.5339570480989057,FP,undeclared milk
+3,F-0856-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0814-2023,92128,Food,Class III,0.6670151965334012,FP,potential undeclared allergen from cross contamination. product contains tree nuts (hazelnuts and walnuts) and potential cross contamination from other tree nuts (almonds and cashews).
+3,F-0915-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0851-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0850-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0847-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0905-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0907-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0859-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0813-2023,92128,Food,Class III,0.6670151965334012,FP,potential undeclared allergen from cross contamination. product contains tree nuts (hazelnuts and walnuts) and potential cross contamination from other tree nuts (almonds and cashews).
+3,F-0779-2023,91963,Food,Class II,0.19980947160566778,FP,possible risk of pathogen contamination due to inadequate pasteurization.
+3,F-0855-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0843-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0854-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0903-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0911-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0899-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0927-2023,92122,Food,Class II,0.8551659065038184,FP,undeclared fish and soy.
+3,F-0914-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0853-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0852-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0934-2023,92302,Food,Class II,0.27190341414118013,FP,contains undeclared ingredients including wheat and sesame
+3,F-0842-2023,92123,Food,Class II,0.4325548531898508,FP,"undeclared allergen, milk, due to incorrect masterpack."
+3,F-0898-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0821-2023,92116,Food,Class II,0.31203712261215744,FP,"potential soft rubber fragments in the product, which could pose the risk of a choking hazard."
+3,F-0845-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0917-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0906-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0849-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0830-2023,92183,Food,Class II,0.5248856227429443,FP,elevated levels of lead
+3,F-0889-2023,92196,Food,Class II,0.6746655769494188,FP,undeclared egg. lemon curd yogurt was mis-labeled as vanilla bean yogurt and egg is not declared on vanilla bean yogurt label.
+3,F-0953-2023,92218,Food,Class II,0.2068821553173432,FP,product may exceed fda guidance levels for leachable lead.
+3,F-0891-2023,92167,Food,Class III,0.32741905297599744,FP,"the firm was notified by a consumer that the product label is incorrect. the label says, ""gluten free"" however the product contains wheat."
+3,F-0904-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0848-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0858-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0857-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0912-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0902-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0910-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0900-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0909-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0769-2023,92023,Food,Class II,0.5339570480989057,FP,undeclared milk
+3,F-0844-2023,92134,Food,Class II,0.7992608478603495,FP,"undeclared allergens: soy, milk and tree nuts"
+3,F-0916-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0901-2023,92139,Food,Class II,0.4574291391738295,FP,"allergen contains statement does not declare ""milk"""
+3,F-0978-2023,92385,Food,Class II,0.4462256424918953,FP,peg-40 not declared as an ingredient on the label
+3,F-0971-2023,92295,Food,Class II,0.20335692521356258,FP,product contains undeclared soy lecithin and brown sugar syrup.
+3,F-0998-2023,92417,Food,Class II,0.5920178645205111,FP,undeclared milk allergen
+3,F-0989-2023,92372,Food,Class II,0.7991416173955602,FP,infant formula contains undeclared tyrosine
+3,F-0972-2023,92295,Food,Class II,0.20335692521356258,FP,product contains undeclared soy lecithin and brown sugar syrup.
+3,F-0988-2023,92361,Food,Class II,0.6384189316624813,FP,may contain undeclared tree-nuts
+3,F-1229-2023,92519,Food,Class II,0.34347093481738833,FP,may contain trace amounts of undeclared milk
+3,F-1021-2023,92281,Food,Class II,0.23735545244215003,FP,"due to over pressurization, can may fail/explode."
+3,F-1289-2023,92677,Food,Class II,0.29196111524953877,FP,product possibly contaminated with deer droppings
+3,F-1020-2023,92450,Food,Class II,0.8231911532517955,FP,product may be contaminated with salmonella
+3,F-1023-2023,92421,Food,Class II,0.8035901548092386,FP,products may be contaminated with listeria monocytogenes.
+3,F-1287-2023,92424,Food,Class II,0.5339570480989057,FP,undeclared milk
+3,F-1019-2023,92450,Food,Class II,0.8231911532517955,FP,product may be contaminated with salmonella
+3,F-1228-2023,92528,Food,Class III,0.5339570480989057,FP,undeclared milk
+3,F-1230-2023,92519,Food,Class II,0.34347093481738833,FP,may contain trace amounts of undeclared milk
+3,F-1018-2023,92450,Food,Class II,0.8231911532517955,FP,product may be contaminated with salmonella
+3,F-1010-2023,92513,Food,Class II,0.3272008482417694,FP,chicken sandwich was made with uncooked chicken.
+3,F-1237-2023,92652,Food,Class II,0.24119112351412977,FP,incorrect label placed on product - undeclared sugar
+3,F-1252-2023,92646,Food,Class II,0.5339570480989057,FP,undeclared milk
+3,F-1253-2023,92593,Food,Class II,0.1866594344092821,FP,product contains high levels of patulin (above 50ppb).
+3,F-1395-2023,92649,Food,Class II,0.27112278378808014,FP,ice cream grab n go pint containers' labels do not declare any ingredients including allergens coconut.
+3,F-1385-2023,92649,Food,Class II,0.37322424256020004,FP,"ice cream grab n go pint and cup containers' labels do not declare any ingredients including allergens egg, milk, and wheat."
+3,F-1437-2023,92773,Food,Class III,0.9530460000097766,FP,undeclared peanut
+3,F-1314-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1404-2023,92763,Food,Class II,0.32155272055511896,FP,"undeclared allergen - wheat, milk, and soybean oil"
+3,F-1335-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1456-2023,92624,Food,Class II,0.29679413689402834,FP,the firm discovered that bottles labeled as fanta orange zero sugar actually contains regular fanta orange. the regular product contains 73g of sugar where the fanta zero contains 0g of sugar.
+3,F-1330-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1387-2023,92649,Food,Class II,0.5102857070938777,FP,ice cream grab n go cup containers' labels do not declare any ingredients including allergens egg and milk.
+3,F-1453-2023,92849,Food,Class II,0.3893313004947555,FP,potentially contaminated with deer feces
+3,F-1393-2023,92649,Food,Class II,0.5440958453867837,FP,ice cream grab n go pint and cup containers' labels do not declare any ingredients including allergens egg and milk.
+3,F-1390-2023,92649,Food,Class II,0.37322424256020004,FP,"ice cream grab n go pint and cup containers' labels do not declare any ingredients including allergens egg, milk, and wheat."
+3,F-1388-2023,92649,Food,Class II,0.5342818631593754,FP,ice cream grab n go pint containers' labels do not declare any ingredients including allergens egg and milk.
+3,F-1386-2023,92649,Food,Class II,0.4743128482164735,FP,"ice cream grab n go pint containers' labels do not declare any ingredients including allergens egg, milk, soy, and wheat."
+3,F-1310-2023,92642,Food,Class II,0.3141110245197727,FP,label declares orzo and feta cheese but does not declare orzo pasta (wheat) and milk.
+3,F-1439-2023,92773,Food,Class III,0.9530460000097766,FP,undeclared peanut
+3,F-1323-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1298-2023,92687,Food,Class II,0.5014810174669158,FP,undeclared soy
+3,F-1295-2023,92685,Food,Class III,0.24884214170393582,FP,"fda sample analysis of natural systems brand multi vitamin, 60 tablets, found the magnesium content as 33.5% of the amount declared in label."
+3,F-1337-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1316-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1435-2023,92773,Food,Class III,0.9530460000097766,FP,undeclared peanut
+3,F-1321-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1334-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1342-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1308-2023,92642,Food,Class II,0.2804210204233436,FP,"label declares pasta, parmesan cheese, mayonnaise but does not declare wheat, milk, and soybean oil."
+3,F-1305-2023,92674,Food,Class II,0.5129772982223687,FP,"does not declare the major food allergen ""milk"""
+3,F-1315-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1313-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1318-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1332-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1397-2023,92649,Food,Class II,0.46034195720622545,FP,ice cream grab n go pint containers' labels do not declare any ingredients including allergens coconut and soy.
+3,F-1324-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1331-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1320-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1328-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1400-2023,92829,Food,Class II,0.3829226155595622,FP,product potentially contaminated with deer feces
+3,F-1309-2023,92642,Food,Class II,0.383141138608296,FP,label declares feta cheese but does not declare milk.
+3,F-1440-2023,92773,Food,Class III,0.9530460000097766,FP,undeclared peanut
+3,F-1422-2023,92717,Food,Class III,0.3154699387238009,FP,bromate in finished product exceeds the mcl of 10ppb.
+3,F-1394-2023,92649,Food,Class II,0.25076526446551006,FP,ice cream grab n go pint containers' labels do not declare any ingredients including allergens coconut and wheat.
+3,F-1441-2023,92773,Food,Class III,0.9530460000097766,FP,undeclared peanut
+3,F-1336-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1326-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1392-2023,92649,Food,Class II,0.5342818631593754,FP,ice cream grab n go pint containers' labels do not declare any ingredients including allergens egg and milk.
+3,F-1297-2023,92591,Food,Class II,0.4651682577227383,FP,"zinc sulfate monohydrate, usp may contain elevated levels of lead."
+3,F-1339-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1396-2023,92649,Food,Class II,0.3977180135637639,FP,ice cream grab n go pint containers' labels do not declare any ingredients including allergens coconut and peanut.
+3,F-1389-2023,92649,Food,Class II,0.3615118718381082,FP,"ice cream grab n go pint containers' labels do not declare any ingredients including allergens egg, milk, and wheat."
+3,F-1434-2023,92773,Food,Class III,0.9530460000097766,FP,undeclared peanut
+3,F-1312-2023,92642,Food,Class II,0.23580043303865345,FP,label declares pepperoncini but does not declare sulfite and fd&c yellow #5. label declares feta cheese but does not declare milk.
+3,F-1319-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1296-2023,92685,Food,Class III,0.29912212160431456,FP,fda evaluation of natural systems brand hair - skin nail dietary supplement label disclosed several deficiencies to 21 cfr 101 labeling regulations.
+3,F-1327-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1365-2023,92722,Food,Class II,0.7196646857027529,FP,undeclared allergen; milk.
+3,F-1341-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1322-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1338-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1384-2023,92649,Food,Class II,0.3615118718381082,FP,"ice cream grab n go pint containers' labels do not declare any ingredients including allergens egg, milk, and wheat."
+3,F-1325-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1333-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1438-2023,92773,Food,Class III,0.9530460000097766,FP,undeclared peanut
+3,F-1448-2023,92721,Food,Class II,0.651661528401905,FP,"undeclared egg, milk, wheat"
+3,F-1317-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1340-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1329-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1292-2023,92661,Food,Class II,0.6074871292520435,FP,product contains undeclared milk.
+3,F-1398-2023,92803,Food,Class II,0.3829226155595622,FP,product potentially contaminated with deer feces
+3,F-1436-2023,92773,Food,Class III,0.9530460000097766,FP,undeclared peanut
+3,F-1343-2023,92497,Food,Class II,0.5087264767039288,FP,"potential to contain undeclared tree nuts, peanuts and wheat due to allergen cross contamination."
+3,F-1391-2023,92649,Food,Class II,0.41924107959956614,FP,"ice cream grab n go pint containers' labels do not declare any ingredients including allergens egg, milk, and sesame."
+3,F-1484-2023,92872,Food,Class II,0.23022117336195352,FP,signs of bloating in juice cups
+3,F-1487-2023,92871,Food,Class II,0.7196646857027529,FP,undeclared allergen; milk
+3,F-1511-2023,92888,Food,Class II,0.6748420720581849,FP,undeclared allergen - soy flour
+3,F-1488-2023,92871,Food,Class II,0.7196646857027529,FP,undeclared allergen; milk
+3,F-1515-2023,92853,Food,Class II,0.9486840153182576,FP,undeclared egg
+3,F-1485-2023,92872,Food,Class II,0.23022117336195352,FP,signs of bloating in juice cups
+3,F-1516-2023,92853,Food,Class II,0.9486840153182576,FP,undeclared egg
+3,F-1510-2023,92888,Food,Class II,0.6748420720581849,FP,undeclared allergen - soy flour
+3,F-1482-2023,92891,Food,Class II,0.2021413709712352,FP,undeclared sesame
+3,F-1514-2023,92853,Food,Class II,0.9486840153182576,FP,undeclared egg
+3,F-1489-2023,92871,Food,Class II,0.7196646857027529,FP,undeclared allergen; milk
+3,F-1492-2023,92809,Food,Class III,0.5122429476268348,FP,firm's sample revealed positive findings for coliforms.
+3,F-1513-2023,92934,Food,Class I,0.11414782936441381,FN,product appears to be yellow oleander instead of nuez de la india as labeled.
+3,F-1486-2023,92872,Food,Class II,0.23022117336195352,FP,signs of bloating in juice cups
+3,F-0294-2024,93090,Food,Class II,0.5718537333918404,FP,"undeclared wheat, soy and coconut"
+3,F-0009-2024,93022,Food,Class II,0.340651371285181,FP,no pre-market notification and mixing instructions not in ounces
+3,F-1618-2023,93025,Food,Class II,0.7484957451894688,FP,undeclared cashews
+3,F-0010-2024,93072,Food,Class II,0.7360728954297597,FP,"fairfield gourmet food corp. d/b/a david s cookies ,28 industrial road, fairfield nj 07004has initiated a recall of markside ultimate peanut butter chocolate cake, 7 oz.(198g) plastic package (i.e.) clamp shell 8 package per case, lot # bs23212 (manufactured on july, 31, 2023) because of mislabeled / undeclared allergens (peanuts)"
+3,F-0008-2024,93022,Food,Class II,0.340651371285181,FP,no pre-market notification and mixing instructions not in ounces
+3,F-0405-2024,92770,Food,Class III,0.24648816951101532,FP,contains sodium nitrite recalled for potential metal contamination
+3,F-0417-2024,92050,Food,Class II,0.3488570336773427,FP,sub-ingredients not declared for sunflower butter.
+3,F-0418-2024,92050,Food,Class II,0.3488570336773427,FP,sub-ingredients not declared for sunflower butter.
+3,F-0464-2024,93321,Food,Class II,0.18832446976917663,FP,seasoning may contain sesame
+3,F-0301-2024,93205,Food,Class II,0.2021413709712352,FP,undeclared sesame
+3,F-0416-2024,92050,Food,Class II,0.3488570336773427,FP,sub-ingredients not declared for sunflower butter.
+3,F-0303-2024,93126,Food,Class II,0.1865798246467802,FP,brady street cheese sprinkle may contain sesame.
+3,F-0328-2024,93348,Food,Class II,0.2743723555360398,FP,"marketed towards preterm infants without approval as a new drug or licensed biologic, as well as unsafe food additive"
+3,F-0415-2024,92050,Food,Class II,0.3488570336773427,FP,sub-ingredients not declared for sunflower butter.
+3,F-0414-2024,92050,Food,Class II,0.3488570336773427,FP,sub-ingredients not declared for sunflower butter.
+3,F-0462-2024,93271,Food,Class III,0.6626284322171692,FP,potentially contaminated with peanut
+3,F-0602-2024,93571,Food,Class III,0.4070002469490466,FP,label mix-up and therefore required label information is inaccurate
+3,F-0503-2024,93432,Food,Class II,0.9293192816889719,FP,undeclared egg and soy
+3,F-0567-2024,93497,Food,Class II,0.6670335495338677,FP,product contains undeclared soy.
+4,D-0220-2024,93422,Drugs,Class I,0.12716416577792153,FN,defective container: powder may leak out of the pouch
+4,D-0258-2024,93829,Drugs,Class II,0.18568683310515655,FP,subpotent drug
+4,D-0223-2024,93713,Drugs,Class II,0.19360428323239603,FP,presence of foreign tablets/capsules - identified as tizanidine 2 mg tablets.
+4,D-0321-2024,93867,Drugs,Class III,0.2704023247936322,FP,discoloration: discolored tablets (shades of blue) mixed in with the white inert remainder tablets.
+4,D-0336-2024,93843,Drugs,Class II,0.20951105456804858,FP,"incorrect product concentration on the overwrap label: the overwrap label incorrectly identified the product strength as 4 mg / 250 ml; however, the primary bag label correctly identified the product strength as 8 mg / 250 ml."
+4,D-0322-2024,93867,Drugs,Class III,0.2704023247936322,FP,discoloration: discolored tablets (shades of blue) mixed in with the white inert remainder tablets.
+4,D-0386-2024,94015,Drugs,Class II,0.17099462290039194,FP,"stability testing failures for one or two of the four active pharmaceutical ingredients among the finished drug products, i.e., phenylephrine hcl, and/or chlorpheniramine maleate."
+4,D-0370-2024,94184,Drugs,Class II,0.1759322795177691,FP,"lack of assurance of sterility: pinholes, within the blue label characters on the excel bag, specifically within the dotted characters on the label, resulting in leaks."
+4,D-0387-2024,94015,Drugs,Class II,0.17099462290039194,FP,"stability testing failures for one or two of the four active pharmaceutical ingredients among the finished drug products, i.e., phenylephrine hcl, and/or chlorpheniramine maleate."
+4,D-0392-2024,94208,Drugs,Class II,0.18979149773203816,FP,the filter included in the carton has an expiration date that has expired prior to the expiration date of the actual product lot.
+4,D-0476-2024,94378,Drugs,Class II,0.18568683310515655,FP,subpotent drug
+4,D-0501-2024,94575,Drugs,Class II,0.27725147540994194,FP,microbial contamination of non-sterile products - presence of acetobacter nitrogenifigens bacteria
+4,D-0500-2024,94575,Drugs,Class II,0.27725147540994194,FP,microbial contamination of non-sterile products - presence of acetobacter nitrogenifigens bacteria
+4,D-0558-2024,94714,Drugs,Class II,0.44069236857358285,FP,"marketed without an approved nda/anda: fda laboratory analysis found the product to contain undeclared diclofenac and methocarbamol,"
+4,D-0539-2024,94605,Drugs,Class III,0.1869253606529584,FP,"labeling: not elsewhere classified: back label states each contains: cephalexin monohydrate, usp equivalent to 5g' on the back label instead of each bottle contains: cephalexin monohydrate, usp equivalent to 5g'"
+4,D-0546-2024,94568,Drugs,Class II,0.17408977492224598,FP,failed stability specifications - at 12 months 2-8 degrees c followed by 6 weeks at 25 degrees c.
+4,D-0549-2024,94738,Drugs,Class II,0.26399394326714143,FP,product mix up. a bottle labeled as phenazopyridine hcl tablets usp 100 mg contained phenobarbital tablets 16.2 mg.
+4,D-0610-2024,94782,Drugs,Class II,0.26728613277168894,FP,microbial contamination of non-sterile products: presence of terribacillus species organism
+4,D-0605-2024,94715,Drugs,Class I,0.09711700239120537,FN,failed dissolution specifications
+4,D-0570-2024,94868,Drugs,Class II,0.18163179756537398,FP,cgmp deviations and presence of particulate matter: glass
+4,D-0598-2024,94898,Drugs,Class II,0.2311612464561513,FP,microbial contamination of non-sterile products: confirmed presence of mold contamination
+4,D-0604-2024,94715,Drugs,Class I,0.09711700239120537,FN,failed dissolution specifications
+4,D-0608-2024,94887,Drugs,Class II,0.21575620752370783,FP,this product is being recalled due to the tube weld failure presents itself as a slow leak and can be difficult to detect.
+4,D-0013-2025,95422,Drugs,Class II,0.1798604561141001,FP,"incorrect/undeclared excipients: the inactive ingredients labeled on the product boxes and tubes are listed as ""mineral oil , petrolatum "". the inactive ingredients in the actual product are polyethylene glycol 400 , polyethylene glycol 4000."
+4,D-0024-2025,95520,Drugs,Class II,0.4312090880921531,FP,marketed without an approved nda/anda: fda analysis found the product to be tainted with undeclared diclofenac and acetaminophen.
+4,D-0006-2025,95389,Drugs,Class II,0.1765153142765116,FP,defective delivery system: the dip tube is clogged causing the spray not to work.
+4,D-0662-2024,95339,Drugs,Class II,0.2618534120186099,FP,microbial contamination of non-sterile product
+4,D-0039-2025,95664,Drugs,Class II,0.19661326520263553,FP,labeling: missing label
+4,D-0042-2025,95587,Drugs,Class II,0.45477071469654945,FP,"marketed without an approved nda/anda: fda analysis found product to be tainted with undeclared acetaminophen, diclofenac and phenylbutazone."
+4,D-0046-2025,95647,Drugs,Class II,0.18568683310515655,FP,subpotent drug
+4,D-0120-2025,95768,Drugs,Class II,0.2220100229598227,FP,superpotent drug and subpotent drug: potency failures obtained
+4,D-0127-2025,95768,Drugs,Class II,0.2220100229598227,FP,superpotent drug and subpotent drug: potency failures obtained
+4,D-0133-2025,95817,Drugs,Class II,0.3183930636851117,FP,subpotent and superpotent drug
+4,D-0136-2025,95817,Drugs,Class II,0.3183930636851117,FP,subpotent and superpotent drug
+4,D-0124-2025,95768,Drugs,Class II,0.2220100229598227,FP,superpotent drug and subpotent drug: potency failures obtained
+4,D-0131-2025,95817,Drugs,Class II,0.3183930636851117,FP,subpotent and superpotent drug
+4,D-0135-2025,95817,Drugs,Class II,0.3183930636851117,FP,subpotent and superpotent drug
+4,D-0132-2025,95817,Drugs,Class II,0.3183930636851117,FP,subpotent and superpotent drug
+4,D-0118-2025,95768,Drugs,Class II,0.2220100229598227,FP,superpotent drug and subpotent drug: potency failures obtained
+4,D-0122-2025,95768,Drugs,Class II,0.2220100229598227,FP,superpotent drug and subpotent drug: potency failures obtained
+4,D-0134-2025,95817,Drugs,Class II,0.3183930636851117,FP,subpotent and superpotent drug
+4,D-0128-2025,95768,Drugs,Class II,0.2220100229598227,FP,superpotent drug and subpotent drug: potency failures obtained
+4,D-0121-2025,95768,Drugs,Class II,0.2220100229598227,FP,superpotent drug and subpotent drug: potency failures obtained
+4,D-0119-2025,95768,Drugs,Class II,0.2220100229598227,FP,superpotent drug and subpotent drug: potency failures obtained
+4,D-0126-2025,95768,Drugs,Class II,0.2220100229598227,FP,superpotent drug and subpotent drug: potency failures obtained
+4,D-0125-2025,95768,Drugs,Class II,0.2220100229598227,FP,superpotent drug and subpotent drug: potency failures obtained
+4,D-0123-2025,95768,Drugs,Class II,0.2220100229598227,FP,superpotent drug and subpotent drug: potency failures obtained
+4,F-0713-2024,93770,Food,Class II,0.23399995655584285,FP,undeclared fish (anchovy) allergen
+4,F-0711-2024,93664,Food,Class II,0.2322672509000042,FP,raspberry kringle may contain undeclared tree nuts (pecans).
+4,F-0793-2024,93743,Food,Class II,0.17192520652257137,FP,product contains elevated levels of patulin.
+4,F-0791-2024,93521,Food,Class II,0.17967917625297228,FP,"contains statement declares gluten but not major allergen of wheat. potential for unintended allergen presence (sesame seed, coconut, soy, wheat, milk and eggs)."
+4,F-0794-2024,93779,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-0906-2024,93866,Food,Class II,0.2886259031939798,FP,undeclared allergens (soy)
+4,F-0905-2024,93866,Food,Class II,0.2886259031939798,FP,undeclared allergens (soy)
+4,F-0802-2024,93564,Food,Class III,0.2540217323451261,FP,"undeclared mct powder (mct oil, acacia fiber)"
+4,F-0803-2024,93707,Food,Class III,0.2072254403098568,FP,"nestle health science has initiated a recall of solgar glucosamine chondroitin, 120 tablets, in glass bottle, 12 bottles per case because of error during packaging in which a a megasorb b-complex product was filled into bottles labeled as glucosamine_chondroitin msm."
+4,F-0904-2024,93866,Food,Class II,0.2661219952381593,FP,undeclared allergens (wheat and soy)
+4,F-0907-2024,93916,Food,Class II,0.22588788547160804,FP,illegible label
+4,F-0796-2024,93698,Food,Class II,0.2779826981478096,FP,undeclared sulfites
+4,F-0931-2024,94069,Food,Class II,0.31657079854958736,FP,undeclared allergen; fish
+4,F-1066-2024,94168,Food,Class II,0.23817979573474554,FP,the product is labeled as carrot cake on the top but the ingredient panel on the bottom is for chocolate cake. the chocolate cake ingredient statement does not include soy which is in the carrot cake.
+4,F-1058-2024,94042,Food,Class II,0.20682012265148736,FP,potential cross contact with sesame.
+4,F-1057-2024,94042,Food,Class II,0.20682012265148736,FP,potential cross contact with sesame.
+4,F-1032-2024,94133,Food,Class III,0.21600691275680622,FP,product was not made in accordance with formula
+4,F-0933-2024,93904,Food,Class II,0.20620613066496968,FP,internal can lining is detaching from can into product.
+4,F-0932-2024,94069,Food,Class II,0.31657079854958736,FP,undeclared allergen; fish
+4,F-1060-2024,94042,Food,Class II,0.20682012265148736,FP,potential cross contact with sesame.
+4,F-1034-2024,93834,Food,Class II,0.29327902482382145,FP,product contains high levels of undeclared sulfites (21.91 mg/serving).
+4,F-1093-2024,94179,Food,Class II,0.23949277767783572,FP,elevated levels of lead found in product
+4,F-1033-2024,93834,Food,Class II,0.23855332969365678,FP,product contains undeclared sulfites (8.05 mg/serving)
+4,F-1059-2024,94042,Food,Class II,0.20682012265148736,FP,potential cross contact with sesame.
+4,F-1064-2024,93985,Food,Class III,0.3069486482066054,FP,undeclared milk.
+4,F-1067-2024,94168,Food,Class II,0.2362574491420738,FP,"the product is labeled as chocolate cake. however, the packaging contains slices of carrot cake. the carrot cake contains soy which is not listed in the ingredient or allergen contain statement."
+4,F-1068-2024,93973,Food,Class II,0.3244295438560394,FP,possible listeria monocytogenes contamination
+4,F-1144-2024,94151,Food,Class III,0.3445255412698146,FP,"during an inspection by ncda, the firm was notified that the product label fails to list any ingredients."
+4,F-1175-2024,94236,Food,Class II,0.21669361479053767,FP,product has been recalled because it may exceed fda guidance levels for leachable lead.
+4,F-1134-2024,94151,Food,Class III,0.2578520961938666,FP,"during an inspection by ncda, the firm was notified that the label does not list the sub ingredients for their products."
+4,F-1094-2024,93604,Food,Class II,0.2866160519703131,FP,contains undeclared drugs diclofenac and dexamethasone acetate
+4,F-1117-2024,94213,Food,Class II,0.22413193256015168,FP,consumer complaints involving floating particles.
+4,F-1122-2024,94281,Food,Class II,0.24128596950867914,FP,due to elevated levels of lead in ground cinnamon
+4,F-1133-2024,94151,Food,Class III,0.26559691220078097,FP,"during an inspection by ncda, the firm was notified that the label does not list any ingredients in the product."
+4,F-1142-2024,94151,Food,Class III,0.35773423416852934,FP,"during an inspection by ncda, the firm was notified that the label fails to list any sub ingredients."
+4,F-1173-2024,94342,Food,Class III,0.30719677701249537,FP,sea salt almond allegator candy has a back label for chocolate covered cherries.
+4,F-1118-2024,94077,Food,Class II,0.18769512877443592,FP,product contains acid red 18
+4,F-1130-2024,94336,Food,Class II,0.28302196984560013,FP,"undeclared milk, wheat, & soy due to incorrect ingredient label"
+4,F-1135-2024,94151,Food,Class III,0.2578520961938666,FP,"during an inspection by ncda, the firm was notified that the label does not list the sub ingredients for their products."
+4,F-1115-2024,94176,Food,Class II,0.1970017838848239,FP,potential contamination with clostridium botulinum
+4,F-1155-2024,94368,Food,Class II,0.33981244870463984,FP,undeclared allergen milk (whey) and undeclared lard
+4,F-1119-2024,94077,Food,Class II,0.18769512877443592,FP,product contains acid red 18
+4,F-1097-2024,93854,Food,Class III,0.18018541880488925,FP,label error during reprint. says 1000 mg instead of 1000 mcg on the center front panel of the label.
+4,F-1146-2024,94151,Food,Class III,0.3445255412698146,FP,"during an inspection by ncda, the firm was notified that the product label fails to list any ingredients."
+4,F-1138-2024,94151,Food,Class III,0.26385627821364455,FP,"during an inspection by ncda, the firm was notified that the label does not list the ingredients for their products."
+4,F-1149-2024,94344,Food,Class III,0.22551628525682973,FP,label mix-up product is labeled as black peppercorn but is actually pink himalayan salt
+4,F-1137-2024,94151,Food,Class III,0.26385627821364455,FP,"during an inspection by ncda, the firm was notified that the label does not list the ingredients for their products."
+4,F-1154-2024,94341,Food,Class II,0.23949277767783572,FP,elevated levels of lead found in product
+4,F-1145-2024,94151,Food,Class III,0.37601878946322553,FP,"during an inspection by ncda, the firm was notified that the product label fails to list any sub ingredients."
+4,F-1141-2024,94151,Food,Class III,0.3393992365070071,FP,"during an inspection by ncda, the firm was notified that the label fails list any sub ingredients."
+4,F-1243-2024,94530,Food,Class II,0.4121437602080501,FP,riced cauliflower tested positive for listeria monocytogenes.
+4,F-1212-2024,94301,Food,Class II,0.3986281270761192,FP,"undeclared milk, egg, and soy"
+4,F-1177-2024,94273,Food,Class II,0.21629069505952978,FP,l. mono contamination
+4,F-1240-2024,94569,Food,Class II,0.21721383211892695,FP,product contains undeclared hydrolyzed soy protein.
+4,F-1220-2024,94480,Food,Class II,0.172609054491843,FP,elevated levels of inorganic arsenic.
+4,F-1205-2024,94387,Food,Class II,0.5522657502146507,FP,undeclared egg
+4,F-1242-2024,94471,Food,Class II,0.1717664283742239,FP,glass contamination
+4,F-1260-2024,94189,Food,Class II,0.24277878044962212,FP,elevated lead levels in cinnamon
+4,F-1257-2024,94488,Food,Class II,0.24104598251713155,FP,undeclared milk and incomplete contains statement
+4,F-1211-2024,94383,Food,Class II,0.1753170593739873,FP,"undeclared sesame. johnny's salad & pasta elegance product was mislabeled as johnny's parmesan garlic seasoning. the johnny's parmesan garlic label did not declare sesame, but sesame seeds are visible through a clear plastic bottle."
+4,F-1203-2024,94357,Food,Class III,0.21985882979200563,FP,product was mislabeled. can labeled as regular mug contains mug zero sugar
+4,F-1259-2024,94596,Food,Class II,0.2896484563691673,FP,contains undeclared crustacean shellfish (shrimp & crab)
+4,F-1269-2024,94556,Food,Class II,0.18842613218927065,FP,contains undeclared coconut.
+4,F-1358-2024,94524,Food,Class II,0.29391208140367014,FP,visible undeclared peanuts
+4,F-1271-2024,94556,Food,Class II,0.18842613218927065,FP,contains undeclared coconut.
+4,F-1265-2024,94556,Food,Class II,0.18842613218927065,FP,contains undeclared coconut.
+4,F-1272-2024,94556,Food,Class II,0.18842613218927065,FP,contains undeclared coconut.
+4,F-1276-2024,94601,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1266-2024,94556,Food,Class II,0.18842613218927065,FP,contains undeclared coconut.
+4,F-1268-2024,94556,Food,Class II,0.18842613218927065,FP,contains undeclared coconut.
+4,F-1270-2024,94556,Food,Class II,0.18842613218927065,FP,contains undeclared coconut.
+4,F-1267-2024,94556,Food,Class II,0.18842613218927065,FP,contains undeclared coconut.
+4,F-1273-2024,94556,Food,Class II,0.18842613218927065,FP,contains undeclared coconut.
+4,F-1427-2024,94392,Food,Class II,0.21376616566978857,FP,contains undeclared gluten
+4,F-1492-2024,94889,Food,Class III,0.313347026410261,FP,product contains undeclared cyclamates.
+4,F-1488-2024,94875,Food,Class II,0.1702297609402315,FP,"allergen (sesame seeds) declared in the ingredient statement but missing from the ""contains"" statement"
+4,F-1516-2024,94880,Food,Class II,0.2100966548122037,FP,glazed ceramic plates are recalled because they may exceed fda guidance levels for leachable lead (3.0mg/l).
+4,F-1428-2024,94392,Food,Class II,0.21376616566978857,FP,contains undeclared gluten
+4,F-1426-2024,94870,Food,Class II,0.18576069404402878,FP,undeclared allergen - coconut
+4,F-1461-2024,94694,Food,Class II,0.19917324360813837,FP,undeclared milk allergen and undeclared yellow no. 5
+4,F-1471-2024,94801,Food,Class II,0.20320068545969655,FP,"foreign object, rubber, found in two tubs of red button vintage creamery cookie dough ice cream."
+4,F-1489-2024,94877,Food,Class III,0.21234198190769715,FP,product sample exceeded tolerance for pesticide fenvalerate
+4,F-1457-2024,94822,Food,Class II,0.17745937388455374,FP,undeclared wheat and milk (foreign language labeling)
+4,F-1460-2024,94694,Food,Class II,0.32826000795735016,FP,undeclared milk allergen
+4,F-1515-2024,94880,Food,Class II,0.2100966548122037,FP,glazed ceramic plates are recalled because they may exceed fda guidance levels for leachable lead (3.0mg/l).
+4,F-1456-2024,94668,Food,Class II,0.2569830224671658,FP,a recall of lactose or lactose powder from grande ingredients in wisconsin. the ingredient has the potential to be contaminated with salmonella
+4,F-1494-2024,94967,Food,Class II,0.19516098389693023,FP,"product was recalled due to the temperature being over 40 degrees and not on ice july 1st, 2024"
+4,F-1594-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1608-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1593-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1743-2024,95143,Food,Class II,0.3501473020439973,FP,due to elevated levels of lead. sample collected by maryland department of health (mddh) tested positive for high levels of lead in ground cinnamon.
+4,F-1609-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1599-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1569-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1647-2024,94925,Food,Class I,0.13693018673760696,FN,undeclared wheat allergen
+4,F-1557-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1582-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1653-2024,95081,Food,Class III,0.1802810205923294,FP,manufacturing without state license and in unsanitary conditions.
+4,F-1571-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1641-2024,94800,Food,Class II,0.2444450975979397,FP,products contain elevated levels of lead.
+4,F-1572-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1554-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1727-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1725-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1556-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1601-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1603-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1575-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1607-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1547-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1543-2024,94927,Food,Class II,0.18171338885806776,FP,mustard potato salad is being recalled due to plastic foreign material.
+4,F-1721-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1600-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1563-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1551-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1726-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1719-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1742-2024,95044,Food,Class II,0.24039754270888775,FP,"product contains elevated levels of lead (2,030 ppb)"
+4,F-1612-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1610-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1570-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1605-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1549-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1585-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1657-2024,94571,Food,Class II,0.544103300195606,FP,potential salmonella contamination
+4,F-1577-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1580-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1584-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1591-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1714-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1597-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1576-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1664-2024,94571,Food,Class II,0.544103300195606,FP,potential salmonella contamination
+4,F-1723-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1720-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1640-2024,95057,Food,Class II,0.309656194935575,FP,"korean shrimp salad may be mislabeled as grilled chicken caesar salad: undeclared shellfish (shrimp), tree nuts (cashew), soybeans, and sesame."
+4,F-1550-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1583-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1606-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1568-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1565-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1713-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1573-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1646-2024,94925,Food,Class I,0.13693018673760696,FN,undeclared wheat allergen
+4,F-1519-2024,94730,Food,Class III,0.17000082125909266,FP,product is missing the ingredient tongkat ali and has additional rhodiola rosea
+4,F-1741-2024,94961,Food,Class II,0.2663744493269151,FP,undeclared soy. carrot cake slices were inadvertently placed into some chocolate cake slice containers. the chocolate cake ingredient statement does not list the allergen soy which is in the carrot cake.
+4,F-1604-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1552-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1566-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1546-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1555-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1724-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1561-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1564-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1587-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1559-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1611-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1581-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1716-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1717-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1598-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1548-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1588-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1553-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1596-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1715-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1558-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1602-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1718-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1589-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1586-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1560-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1590-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1592-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1652-2024,95081,Food,Class III,0.1802810205923294,FP,manufacturing without state license and in unsanitary conditions.
+4,F-1574-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1520-2024,94730,Food,Class III,0.17000082125909266,FP,product is missing the ingredient tongkat ali and has additional rhodiola rosea
+4,F-1578-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1722-2024,94983,Food,Class II,0.2826188913625327,FP,undeclared allergen - soy
+4,F-1737-2024,95117,Food,Class II,0.544103300195606,FP,potential salmonella contamination.
+4,F-1562-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1595-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1567-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1579-2024,94829,Food,Class II,0.40324267787134316,FP,possible contamination with listeria monocytogenes
+4,F-1807-2024,95255,Food,Class II,0.25129438813927973,FP,elevated levels of lead
+4,F-1780-2024,95086,Food,Class II,0.3386579535168826,FP,potential l. monocytogenes
+4,F-1779-2024,95134,Food,Class II,0.2745247157973142,FP,"mamtakim inc.,888 magnolia ave, elizabeth nj 07201 is initiating a recall of scortisoara macinata/ ground cinnamon, 15 g, paper cartons, 20 pieces per paper carton, code: 10c035 because the ground cinnamon product contain elevated levels of lead ."
+4,F-1753-2024,95063,Food,Class II,0.24277878044962212,FP,elevated lead levels in cinnamon
+4,F-1825-2024,95251,Food,Class II,0.22771595743029294,FP,products contain undeclared sub ingredients: wheat and milk
+4,F-1834-2024,95293,Food,Class II,0.2989307473078893,FP,undeclared allergen (fish) ingredient
+4,F-1831-2024,95253,Food,Class II,0.18523264203092202,FP,undeclared soy lecithin and soybean oil on label
+4,F-1827-2024,95251,Food,Class II,0.17382503594508056,FP,products contain undeclared sub ingredient: wheat.
+4,F-1828-2024,95251,Food,Class II,0.17382503594508056,FP,products contain undeclared sub ingredient wheat.
+4,F-1830-2024,95251,Food,Class II,0.22771595743029294,FP,products contain undeclared sub ingredients: wheat and milk.
+4,F-1824-2024,95251,Food,Class II,0.22771595743029294,FP,products contain undeclared sub ingredients: wheat and milk
+4,F-1835-2024,95310,Food,Class II,0.19091402357730944,FP,allergen not listed in the contains statement: fish
+4,F-1826-2024,95251,Food,Class II,0.22771595743029294,FP,products contain undeclared sub ingredients: wheat and milk
+4,F-0004-2025,95213,Food,Class II,0.218871019642683,FP,elevated lead level 0.671 ppm in cacao (chocolate)
+4,F-1823-2024,95251,Food,Class II,0.17382503594508056,FP,products contain undeclared sub ingredient: wheat.
+4,F-1832-2024,95253,Food,Class II,0.18523264203092202,FP,undeclared soy lecithin and soybean oil on label
+4,F-1822-2024,95251,Food,Class II,0.17382503594508056,FP,products contain undeclared sub ingredient: wheat.
+4,F-1829-2024,95251,Food,Class II,0.17644569025937032,FP,products contain undeclared wheat.
+4,F-0051-2025,95463,Food,Class II,0.2490892258910286,FP,non-english labeling
+4,F-0069-2025,95413,Food,Class II,0.189788669077478,FP,no label- undeclared sulfur dioxide
+4,F-1833-2024,95293,Food,Class II,0.2989307473078893,FP,undeclared allergen (fish) ingredient
+4,F-0080-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0093-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0078-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0091-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0077-2025,95506,Food,Class I,0.16000545210997,FN,undeclared allergen:wheat
+4,F-0072-2025,95523,Food,Class II,0.43832928620828515,FP,product may be contaminated with listeria monocytogenes.
+4,F-0095-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0094-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0092-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0082-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0090-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0083-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0142-2025,95631,Food,Class II,0.3131616444991635,FP,product contains undeclared sulfites. the product was sampled by the nysagm s food safety division and tested positive at 120.7 ppm sulfites.
+4,F-0085-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0070-2025,95564,Food,Class II,0.2280115793350361,FP,the international delight zero sugar peppermint mocha is recalled because it was mis-labeled as zero sugar but it contains sugar.
+4,F-0079-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0087-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0086-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0084-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0081-2025,95554,Food,Class II,0.3260934993205899,FP,meal kits contain cooked chicken which was recalled due to contamination with listeria monocytogenes
+4,F-0261-2025,95710,Food,Class II,0.23371017991803003,FP,labeling error. nutren 2.0 ultrapak pouches were mislabeled with an isosource 1.5 label.
+4,F-0298-2025,95740,Food,Class II,0.42163576257243396,FP,potential for contamination of listeria monocytogenes. environmental sample collected by fda yielded positive results for one zone 1 (cutting board) and one zone 3 (floor drain).
+4,F-0265-2025,95742,Food,Class II,0.251719701142969,FP,"spreadable brie, 2/3lb used in sandwich was recalled by manufacturer due to possible listeria monocytogenes contamination"
+4,F-0267-2025,95733,Food,Class II,0.2443438069687741,FP,elevated lead > 2ppm

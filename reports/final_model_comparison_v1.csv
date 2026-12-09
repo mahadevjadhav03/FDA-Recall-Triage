@@ -1,0 +1,17 @@
+model,evaluation,macro_f1_mean,macro_f1_std,class_I_recall_mean,class_III_precision_mean,class_III_recall_mean
+TF-IDF + Logistic Regression Balanced,strict_test,0.6282,0.0731,0.775,0.3128,0.557
+TF-IDF + LR + Sample Weights,strict_test,0.6253,0.0795,0.6822,0.4858,0.3041
+TF-IDF + LR + Structured Features,strict_test,0.6069,0.0738,0.6972,0.4458,0.2293
+TF-IDF + Logistic Regression,strict_test,0.6068,0.0754,0.6954,0.4653,0.231
+TF-IDF + LR + Product Description,strict_test,0.5807,0.0481,0.6598,0.4555,0.193
+Keyword Rules,strict_test,0.5173,0.0907,0.559,0.2703,0.05
+Majority Classifier,strict_test,0.248,0.012,0.0,0.0,0.0
+Product Type Prior,strict_test,0.248,0.012,0.0,0.0,0.0
+TF-IDF + LR + Sample Weights,test,0.6456,0.0774,0.7701,0.4362,0.3342
+TF-IDF + Logistic Regression Balanced,test,0.6439,0.0715,0.8239,0.3112,0.5964
+TF-IDF + Logistic Regression,test,0.6225,0.0784,0.7574,0.4406,0.2462
+TF-IDF + LR + Structured Features,test,0.6218,0.0776,0.7536,0.4305,0.2459
+TF-IDF + LR + Product Description,test,0.5944,0.0631,0.7105,0.4398,0.1971
+Keyword Rules,test,0.5413,0.0776,0.6174,0.2812,0.0749
+Majority Classifier,test,0.2481,0.0102,0.0,0.0,0.0
+Product Type Prior,test,0.2481,0.0102,0.0,0.0,0.0
