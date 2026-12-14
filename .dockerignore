@@ -1,0 +1,8 @@
+.venv/
+.git/
+data/
+notebooks/
+reports/
+__pycache__/
+*.ipynb
+check_input.py
