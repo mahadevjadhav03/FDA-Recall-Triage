@@ -3,11 +3,11 @@
         "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
         "terms": "https://open.fda.gov/terms/",
         "license": "https://open.fda.gov/license/",
-        "last_updated": "2026-11-25",
+        "last_updated": "2026-12-16",
         "results": {
             "skip": 0,
             "limit": 300,
-            "total": 18202
+            "total": 18237
         }
     },
     "results": [
@@ -181,9 +181,9 @@
                     true
                 ],
                 "unii": [
-                    "G83415V073",
-                    "JJ768O327N",
                     "6DPV8NK46S",
+                    "JJ768O327N",
+                    "G83415V073",
                     "O1ZPV620O4"
                 ]
             },
@@ -654,13 +654,13 @@
                     "ENOXAPARIN SODIUM"
                 ],
                 "rxcui": [
+                    "854228",
                     "854235",
                     "854238",
                     "854241",
                     "854245",
                     "854248",
-                    "854252",
-                    "854228"
+                    "854252"
                 ],
                 "spl_id": [
                     "82c50153-58b8-4c35-8fc2-1d9b3d3ac7de"
@@ -709,6 +709,32 @@
             "termination_date": "20240929",
             "report_date": "20240103",
             "code_info": "Batch SAH06821A",
+            "more_code_info": ""
+        },
+        {
+            "status": "Ongoing",
+            "city": "Lexington",
+            "state": "NE",
+            "country": "United States",
+            "classification": "Class II",
+            "openfda": {},
+            "product_type": "Drugs",
+            "event_id": "100335",
+            "recalling_firm": "EPM Packaging, Inc.",
+            "address_1": "210 E 4th St",
+            "address_2": "",
+            "postal_code": "68850-2105",
+            "voluntary_mandated": "Voluntary: Firm initiated",
+            "initial_firm_notification": "Telephone",
+            "distribution_pattern": "US Nationwide",
+            "recall_number": "D-0225-2027",
+            "product_description": "Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactured by: Rising Health LLC, Saddlebrook NJ, 07663; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
+            "product_quantity": "",
+            "reason_for_recall": "CGMP Deviations",
+            "recall_initiation_date": "20261110",
+            "center_classification_date": "20261209",
+            "report_date": "20261216",
+            "code_info": "Lot N24131X1 (Exp. 11/30/2026)",
             "more_code_info": ""
         },
         {
@@ -2684,7 +2710,7 @@
                     "854919"
                 ],
                 "spl_id": [
-                    "14845631-19ff-46a4-bb21-361f023941f6"
+                    "7ad8435c-1bdd-420a-86e1-ec01aee1c9a6"
                 ],
                 "spl_set_id": [
                     "b9ee689a-ea12-435d-b01c-70d45891e62f"
@@ -2721,8 +2747,8 @@
                     "Thiazides [CS]"
                 ],
                 "unii": [
-                    "UR59KN573L",
-                    "0J48LPH2TH"
+                    "0J48LPH2TH",
+                    "UR59KN573L"
                 ]
             },
             "product_type": "Drugs",
@@ -7176,28 +7202,28 @@
                     "0303786323777"
                 ],
                 "nui": [
-                    "N0000000070",
-                    "N0000175561",
                     "N0000175359",
                     "N0000175419",
-                    "M0471776"
-                ],
-                "pharm_class_moa": [
-                    "Angiotensin 2 Receptor Antagonists [MoA]"
-                ],
-                "pharm_class_epc": [
-                    "Angiotensin 2 Receptor Blocker [EPC]",
-                    "Thiazide Diuretic [EPC]"
+                    "M0471776",
+                    "N0000000070",
+                    "N0000175561"
                 ],
                 "pharm_class_pe": [
                     "Increased Diuresis [PE]"
                 ],
+                "pharm_class_epc": [
+                    "Thiazide Diuretic [EPC]",
+                    "Angiotensin 2 Receptor Blocker [EPC]"
+                ],
                 "pharm_class_cs": [
                     "Thiazides [CS]"
                 ],
+                "pharm_class_moa": [
+                    "Angiotensin 2 Receptor Antagonists [MoA]"
+                ],
                 "unii": [
-                    "80M03YXJ7I",
-                    "0J48LPH2TH"
+                    "0J48LPH2TH",
+                    "80M03YXJ7I"
                 ]
             },
             "product_type": "Drugs",
@@ -8989,6 +9015,9 @@
                 "substance_name": [
                     "AZELAIC ACID"
                 ],
+                "rxcui": [
+                    "1041518"
+                ],
                 "spl_id": [
                     "2eb69eeb-ca81-4731-9758-4ac9d9180588"
                 ],
@@ -9349,24 +9378,24 @@
                     "0368462323304"
                 ],
                 "nui": [
-                    "N0000175589",
-                    "N0000000121",
                     "N0000008553",
-                    "N0000175911"
-                ],
-                "pharm_class_epc": [
-                    "HMG-CoA Reductase Inhibitor [EPC]",
-                    "Dietary Cholesterol Absorption Inhibitor [EPC]"
-                ],
-                "pharm_class_moa": [
-                    "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+                    "N0000175911",
+                    "N0000175589",
+                    "N0000000121"
                 ],
                 "pharm_class_pe": [
                     "Decreased Cholesterol Absorption [PE]"
                 ],
+                "pharm_class_epc": [
+                    "Dietary Cholesterol Absorption Inhibitor [EPC]",
+                    "HMG-CoA Reductase Inhibitor [EPC]"
+                ],
+                "pharm_class_moa": [
+                    "Hydroxymethylglutaryl-CoA Reductase Inhibitors [MoA]"
+                ],
                 "unii": [
-                    "AGG2FN16EV",
-                    "EOR26LQQ24"
+                    "EOR26LQQ24",
+                    "AGG2FN16EV"
                 ]
             },
             "product_type": "Drugs",
@@ -11099,32 +11128,6 @@
             "report_date": "20220831",
             "code_info": "SKU: 2096628",
             "more_code_info": ""
-        },
-        {
-            "status": "Terminated",
-            "city": "Newbern",
-            "state": "TN",
-            "country": "United States",
-            "classification": "Class II",
-            "openfda": {},
-            "product_type": "Drugs",
-            "event_id": "65479",
-            "recalling_firm": "Main Street Family Pharmacy, LLC",
-            "address_1": "126 East Main Street",
-            "address_2": "N/A",
-            "postal_code": "38059",
-            "voluntary_mandated": "Voluntary: Firm initiated",
-            "initial_firm_notification": "Telephone",
-            "distribution_pattern": "nationwide, specifically:  AK, AL, AZ, CA, CO, CT, DC, FL, GA, HI, IL, IN, KS, KY, LA, MA, MD, MN, MO, MS, NC,   NE, NH, NJ, NM, NV, NY, OH, OK, OR, PA, SC, TN, TX, UT, VA, WA, WI, and WV",
-            "recall_number": "D-030-2014",
-            "product_description": "Alphahydroxyprogesterone, 250mg, Main Street Compounding Pharmacy, 126 East Main Street, Newbern, TN 38059, 888-658-6200",
-            "product_quantity": "17 units",
-            "reason_for_recall": "The firm received seven reports of adverse reactions in the form of skin abscesses potentially linked to compounded preservative-free methylprednisolone 80mg/ml 10 ml vials.",
-            "recall_initiation_date": "20130528",
-            "center_classification_date": "20131203",
-            "termination_date": "20140422",
-            "report_date": "20131211",
-            "code_info": "all codes distributed prior to and including 05/23/2013"
         }
     ]
 }
